@@ -111,7 +111,7 @@ export const payRoutes = {
     }
     const origin = originFor(env, request.url);
     const customerId = await stripeCustomerFor(env, secret, user);
-    const priceId = await catalogPriceId(secret, env.SHIPSITE_PROJECT_ID ?? "" ?? "", tier, billing);
+    const priceId = await catalogPriceId(secret, env.SHIPSITE_PROJECT_ID ?? "", tier, billing);
     if (!priceId) return jsonFn({ error: "price_not_configured" }, 503);
     const params = {
       mode: "subscription",

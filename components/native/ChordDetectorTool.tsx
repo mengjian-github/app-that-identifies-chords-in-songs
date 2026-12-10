@@ -21,67 +21,7 @@ function fmtTime(s: number): string {
   return `${m}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }
 
-/** A short synthesised progression in C major, rendered on this device. */
-async function renderSample(): Promise<{ buffer: AudioBuffer; url: string }> {
-  const rate = 22050;
-  const OfflineCtx: typeof OfflineAudioContext =
-    window.OfflineAudioContext ?? (window as unknown as { webkitOfflineAudioContext: typeof OfflineAudioContext }).webkitOfflineAudioContext;
-  const ctx = new OfflineCtx(1, rate * 16, rate);
-  const chords: [number[], number][] = [
-    [[261.63, 329.63, 392.0], 2], // C
-    [[293.66, 349.23, 440.0], 2], // Dm
-    [[349.23, 440.0, 523.25], 2], // F
-    [[261.63, 329.63, 392.0], 2], // C
-    [[220.0, 261.63, 329.63], 2], // Am
-    [[246.94, 293.66, 392.0], 2], // G
-    [[261.63, 329.63, 392.0], 2], // C
-    [[196.0, 246.94, 293.66], 2], // G
-  ];
-  let t = 0;
-  for (const [freqs, dur] of chords) {
-    for (const f of freqs) {
-      const osc = ctx.createOscillator();
-      const g = ctx.createGain();
-      osc.type = "sawtooth";
-      osc.frequency.value = f;
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.22, t + 0.05);
-      g.gain.setValueAtTime(0.22, t + dur - 0.15);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + dur - 0.01);
-      osc.connect(g).connect(ctx.destination);
-      osc.start(t);
-      osc.stop(t + dur);
-    }
-    t += dur;
-  }
-  const buffer = await ctx.startRendering();
-  const url = bufferToWavUrl(buffer);
-  return { buffer, url };
-}
-
-function bufferToWavUrl(buffer: AudioBuffer): string {
-  const ch = buffer.getChannelData(0);
-  const bytes = new ArrayBuffer(44 + ch.length * 2);
-  const view = new DataView(bytes);
-  const str = (off: number, s: string) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
-  str(0, "RIFF");
-  view.setUint32(4, 36 + ch.length * 2, true);
-  str(8, "WAVEfmt ");
-  view.setUint32(16, 16, true);
-  view.setUint16(20, 1, true);
-  view.setUint16(22, 1, true);
-  view.setUint32(24, buffer.sampleRate, true);
-  view.setUint32(28, buffer.sampleRate * 2, true);
-  view.setUint16(32, 2, true);
-  view.setUint16(34, 16, true);
-  str(36, "data");
-  view.setUint32(40, ch.length * 2, true);
-  for (let i = 0; i < ch.length; i++) {
-    const v = Math.max(-1, Math.min(1, ch[i]));
-    view.setInt16(44 + i * 2, v < 0 ? v * 0x8000 : v * 0x7fff, true);
-  }
-  return URL.createObjectURL(new Blob([bytes], { type: "audio/wav" }));
-}
+const SAMPLE_URL = "/sample/the-entertainer-1902.mp3";
 
 export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string }) {
   const [phase, setPhase] = useState<Phase>("idle");
@@ -171,14 +111,20 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
   }, []);
 
   const onSample = useCallback(async () => {
-    const { buffer, url } = await renderSample();
-    if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
-    objectUrl.current = url;
-    setSrc(url);
-    setPending(null);
-    setFileName("sample-progression.wav");
     setStatus(t.toolStatusSample);
-    void analyse({ buffer, name: "sample" });
+    try {
+      const response = await fetch(SAMPLE_URL);
+      if (!response.ok) throw new Error("sample fetch failed");
+      const bytes = await response.arrayBuffer();
+      if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
+      objectUrl.current = URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" }));
+      setSrc(objectUrl.current);
+      setPending(null);
+      setFileName("The Entertainer (1902) — Scott Joplin");
+      void analyse(new File([bytes], "the-entertainer-1902.mp3", { type: "audio/mpeg" }));
+    } catch {
+      setStatus("The sample could not be loaded — check your connection and try again.");
+    }
   }, [analyse, t]);
 
   const togglePlay = useCallback(() => {
@@ -223,14 +169,16 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
               id="at-file"
               name="at-file"
               type="file"
+              data-tool-input="at-file"
               accept="audio/*,.mp3,.wav,.m4a,.flac"
               className="ss-file-input"
               onChange={(e) => onFiles(e.target.files)}
               aria-label={t.toolChooseFile}
             />
           </Dropzone>
-          <PrimaryAction
-            className="chord-detect"
+          <div className="capability-actions">
+            <PrimaryAction
+              className="primary chord-detect"
             aria-disabled={phase === "working" || !fileName ? "true" : undefined}
             onClick={() => {
               if (phase === "working" || !fileName) { fileRef.current?.click(); return; }
@@ -240,8 +188,12 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
           >
             {phase === "working" ? t.toolWorking : t.toolDetect}
           </PrimaryAction>
+          </div>
           <p className="chord-quiet">
-            <button type="button" className="ss-link" onClick={() => void onSample()}>{t.toolTrySample}</button>
+            <button type="button" className="ss-link" data-shipsite-example onClick={() => void onSample()}>{t.toolTrySample}</button>
+            <span className="chord-sample-credit" data-shipsite-example-credit>
+              {" "}{t.toolSampleCredit} — <a href="https://commons.wikimedia.org/wiki/File:%22The_Entertainer%22_(1902),_by_Scott_Joplin.mp3" target="_blank" rel="noreferrer">{t.toolSampleCreditSource}</a>
+            </span>
           </p>
           <p className="ss-hint" role="status" aria-live="polite">{status || t.toolStatusEmpty}</p>
           {phase === "error" ? (

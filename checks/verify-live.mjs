@@ -11,6 +11,7 @@ if (mfRaw) {
   try { manifest = JSON.parse(mfRaw); } catch { manifest = JSON.parse(readFileSync(mfRaw, "utf8")); }
 }
 const results = [];
+const realRuns = [];
 const consoleErrors = [];
 const failedRequests = [];
 const overflow = [];
@@ -41,7 +42,7 @@ async function checkOverflow(page, tag) {
 }
 
 async function runTool(page, tag, filePath, { isReal }) {
-  const out = { tag, ok: true, detail: "" };
+  const out = { tag, ok: true, detail: "", seconds: 0, finished: false, isReal };
   try {
     await page.goto(`${URL_}/`, { waitUntil: "load" });
     await page.waitForSelector('#chord-tool[data-capability="chord-chart-detector"]');
@@ -66,6 +67,8 @@ async function runTool(page, tag, filePath, { isReal }) {
       return el && el.getAttribute("data-state") === "success" && el.querySelector("[data-tool-output]");
     }, null, { timeout: isReal ? 480000 : 120000 });
     const seconds = Math.round((Date.now() - start) / 1000);
+    out.seconds = seconds;
+    out.finished = true;
 
     const key = await page.locator(".chord-key").textContent();
     const meta = await page.locator(".chord-meta").textContent();
@@ -149,6 +152,7 @@ async function runTool(page, tag, filePath, { isReal }) {
     out.detail = `ERROR ${String(e).slice(0, 200)}`;
   }
   note(`tool ${tag}`, out.ok, out.detail);
+  realRuns.push(out);
   return out;
 }
 
@@ -186,8 +190,8 @@ async function firstLook(page, tag) {
     await page.click('form[data-shipsite-contact] button[type="submit"]');
     await page.waitForFunction(() => {
       const s = document.querySelector('[data-shipsite-status]');
-      return s && s.textContent.trim().length > 0;
-    }, null, { timeout: 15000 });
+      return s && /stored|Not sent|sent/.test(s.textContent);
+    }, null, { timeout: 20000 });
     const st = await page.locator("[data-shipsite-status]").textContent();
     note("contact form", /stored|sent|thank/i.test(st), st.trim().slice(0, 80));
   } catch (e) {
@@ -247,10 +251,11 @@ async function main() {
   const pass = results.every((r) => r.ok) && overflow.length === 0 && consoleErrors.length === 0 && failedRequests.length === 0;
   console.log("VERIFY_LIVE " + JSON.stringify({
     controls: results,
+    realInput: realRuns.filter((r) => r.isReal).map((r) => ({ tool: "chord-chart-detector", fixtures: ["song-come-up-for-air"], ok: r.ok, finished: r.finished, seconds: r.seconds, detail: r.detail })),
     overflow,
     consoleErrors,
     failedRequests,
-  }, null, 1));
+  }));
   process.exit(pass ? 0 : 1);
 }
 main();

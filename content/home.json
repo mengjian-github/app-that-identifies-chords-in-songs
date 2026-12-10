@@ -19,7 +19,7 @@
     {
       "id": "promise",
       "title": "Why do it here",
-      "body": "Everything the core job needs is free, with no paywall sitting between you and the result. Upload, detection, the synced timeline, editing, transpose, capo, loop and speed control all run with no sign-up and no monthly count — the paid plan only adds a stronger cloud analysis for songs your device struggles with.",
+      "body": "Everything the core job needs is free, with no paywall sitting between you and the result. Pick a file, press Detect chords, and the chart appears on the same page: a key, a chord strip synced to the audio, and the controls to play, transpose, loop and slow it. No sign-up, no monthly count — the paid plan only adds a stronger cloud analysis for songs your device struggles with.",
       "items": [
         {
           "title": "Free where others charge",
@@ -27,34 +27,34 @@
         },
         {
           "title": "Runs on your device",
-          "body": "The free analysis is computed in your browser, using the audio analysis tools built into every modern browser (documented in the [web platform's own reference guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)). Your file never leaves your device unless you choose a paid cloud analysis."
+          "body": "The analysis is computed in your browser from the file you pick — decoded with the Web Audio API built into every modern browser (documented in the [web platform's own reference guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)). Your file never leaves your device unless you choose a paid cloud analysis."
         },
         {
           "title": "Honest about what it hears",
-          "body": "Chords in real songs are mostly triads and their extensions ([Wikipedia: Chord (music)](https://en.wikipedia.org/wiki/Chord_(music))), but production can blur them. Every chord carries a confidence mark, and any chord you disagree with is one tap away from corrected."
+          "body": "Chords in real songs are mostly triads and their extensions ([Wikipedia: Chord (music)](https://en.wikipedia.org/wiki/Chord_(music))), but production can blur them. The chart shows the key it found, how many chords it mapped and an overall confidence number, and any chord you disagree with is a double-click away from corrected."
         }
       ]
     },
     {
       "id": "capabilities",
       "title": "What you get from one song file",
-      "body": "One upload covers the whole arc: hear what the song plays, reshape it to your hands, then drill the hard part. Each piece below is part of the free result.",
+      "body": "One file covers the whole arc: detect, play back against the chart, reshape it to your hands, then drill the hard part. Each piece below is part of the free result, and every control sits in the tool itself.",
       "items": [
         {
           "title": "A chord timeline synced to playback",
-          "body": "The chord detector works through the song from first beat to last and lays every change on a timeline that follows the audio as it plays — so you always know exactly which chord lands where."
+          "body": "The detector works through the song from first beat to last and lays every change on a strip that plays along with the audio. Press Play with chords and the active chord highlights as the music moves; press any chord to jump the playback to that exact spot."
         },
         {
-          "title": "Transpose chords to any key",
-          "body": "Move the whole chart up or down to any key, with capo positions shown alongside, so a song written in an unfriendly key still lands on shapes you can play tonight."
+          "title": "Transpose to any key, capo shown",
+          "body": "Shift the whole chart up or down a semitone at a time with the transpose control, and the key line and the capo readout follow — so a song written in an unfriendly key still lands on shapes you can play tonight."
         },
         {
           "title": "Section loop and speed control",
-          "body": "Loop just the chorus or the turnaround until it sticks, and slow down audio without shifting its pitch — learn it at practice tempo, then bring it back to full speed."
+          "body": "Mark a loop start and a loop end on the chart, and playback repeats just that chorus or turnaround until it sticks. The speed control slows the track down for practice and the pitch stays put."
         },
         {
           "title": "Editable, per-chord",
-          "body": "Detection is a starting point, not a verdict. Tap any chord to correct it — a sus instead of a major, an early change — and the corrected chart is what plays back."
+          "body": "Detection is a starting point, not a verdict. Double-click any chord in the strip, type the correction — a sus instead of a major, an early change — and the corrected name is what the chart shows and jumps to."
         },
         {
           "title": "Cloud analysis for dense mixes",
@@ -64,15 +64,15 @@
       "steps": [
         {
           "title": "Choose your file",
-          "body": "Pick the song from your device. Nothing uploads, and there is no account to create first."
+          "body": "Drop an MP3, WAV, M4A or FLAC onto the zone or pick it with the Choose a song file button. Nothing uploads, and there is no account to create first. Files up to 150 MB are read locally."
         },
         {
-          "title": "Review the timeline",
-          "body": "Play it back and follow the chords as they change. Where the confidence mark is low, listen once and fix the chord if it needs it."
+          "title": "Detect and review the timeline",
+          "body": "Press Detect chords and watch the stages — decoding, listening for chord changes, matching chords, finding the key — fill the progress bar. When the chart lands, play it back and check the chords against your ears; fix any with a double-click."
         },
         {
           "title": "Make it playable",
-          "body": "Transpose to your key, set a capo if that suits your instrument, then loop and slow the section you're learning."
+          "body": "Transpose to your key, set a capo if that suits your instrument, then loop and slow the section you're learning. Start over with a new song whenever you're ready."
         }
       ]
     },
@@ -85,7 +85,7 @@
   "faq": [
     {
       "question": "Can it get chords from a YouTube video?",
-      "answer": "People search for a youtube chord finder, but Audio Tools doesn't take video links — pulling audio off a streaming platform isn't something it does. If the song is on your device as an audio file, or you can export the track you own, upload that and you'll have the same chart in under a minute."
+      "answer": "People search for a youtube chord finder, but Audio Tools doesn't take video links — pulling audio off a streaming platform isn't something it does. If the song is on your device as an audio file, or you can export the track you own, drop that on the tool and you'll have the same chart in under a minute."
     },
     {
       "question": "Does it work on a phone or tablet?",
@@ -93,7 +93,7 @@
     },
     {
       "question": "How accurate is the detection?",
-      "answer": "Chord accuracy is strongest on songs with clear harmony — acoustic guitar, piano, most pop and folk arrangements. Dense production, heavy distortion or fast jazz changes can blur it. That's why every chord carries a confidence mark: you can see where to trust the chart and where to give it one listen."
+      "answer": "Chord accuracy is strongest on songs with clear harmony — acoustic guitar, piano, most pop and folk arrangements. Dense production, heavy distortion or fast jazz changes can blur it. The chart shows an overall confidence number with the key, and every chord is editable in place, so one listen tells you where to trust the chart and where to correct it."
     },
     {
       "question": "What does the paid plan add?",
@@ -101,11 +101,11 @@
     },
     {
       "question": "What happens to the file I upload?",
-      "answer": "On the free path, nothing: the analysis is computed on your device and the file is never uploaded. Only a paid cloud analysis sends your song anywhere — to this site's server for processing, for that one request."
+      "answer": "On the free path, nothing: the analysis is computed on your device and the file is never uploaded — that is why there is no account step and no queue. Only a paid cloud analysis sends your song anywhere — to this site's server for processing, for that one request, and it says so before you buy."
     },
     {
       "question": "Can I keep the charts I've corrected?",
-      "answer": "Yes. Sign in and your corrected charts are saved to your account so they're still there next practice session, alongside your plan if you have one. Your library lives at [your account page](/account/); the sign-in itself is in the header."
+      "answer": "Your corrections stay in the tool while the page is open, so you can play, loop and transpose the corrected chart for the whole session — a reload starts fresh. If you need a chart on paper, that is exactly what to tell us about on the [contact page](/contact/)."
     }
   ],
   "schema": {

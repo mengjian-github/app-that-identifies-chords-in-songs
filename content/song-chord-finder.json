@@ -19,37 +19,41 @@
     {
       "id": "tool-support",
       "title": "What you get from a search",
-      "body": "The result is a chord chart laid out on a timeline, in sync with the audio. Each chord sits where it is played, so you can follow the song as it runs and see the change coming. Play the track back with the chords above it, and jump straight to the chorus or the bridge.",
+      "body": "The result is a chord chart laid out on a timeline, in sync with the audio. Each chord sits where it is played on a strip that highlights as the song runs, so you can see the change coming. Play the track back with the chords above it, and jump straight to the chorus or the bridge by pressing that chord.",
       "items": [
         {
           "title": "Free chord detector, no account",
           "body": "The detection runs on your device, so a free chord detector here means no sign-up form, no credit card and no counter ticking down while you work. The [home page](/) shows the same tool with everything it offers."
         },
         {
+          "title": "The key, found and shown",
+          "body": "Alongside the chart the finder reports the key it heard — A minor, E major and the rest — together with how many chords it mapped and its overall confidence. Change the key with the transpose control and the key line follows."
+        },
+        {
           "title": "Chord accuracy you can check by ear",
-          "body": "Because the chords sit on the timeline, checking chord accuracy takes seconds: play the four bars around a change and listen. Where your ear disagrees, edit the chord and move on."
+          "body": "Because the chords sit on the timeline, checking chord accuracy takes seconds: press the four bars around a change and listen. Where your ear disagrees, double-click the chord and type the correction."
         }
       ],
       "steps": [
         {
           "title": "Add your audio file",
-          "body": "Pick an MP3, WAV, M4A or FLAC from your device. The song chord finder reads it locally and starts mapping the chord changes."
+          "body": "Pick an MP3, WAV, M4A or FLAC from your device, up to 150 MB. The song chord finder reads it locally and starts mapping the chord changes — the progress bar names each stage as it goes."
         },
         {
           "title": "Read the chord timeline",
-          "body": "Every chord appears at the moment it is played, grouped into sections as the song moves between verse, chorus and bridge. Tap any chord to hear that exact spot."
+          "body": "Every chord appears at the moment it is played on the strip. Press any chord to hear that exact spot, or press Play with chords and watch the active chord light up as the song moves."
         },
         {
           "title": "Transpose and put on a capo",
-          "body": "Shift the whole chart to any key in one move. The capo display shows where to clamp so the shapes you already know still work."
+          "body": "Shift the whole chart a semitone at a time with the transpose control. The capo readout updates alongside, so you can clamp at the fret that keeps the shapes you already know."
         },
         {
           "title": "Loop and slow it down",
-          "body": "Mark a section and loop it while you play along. Slow down audio to half speed to catch a fast change; the pitch stays where it was, so the chords you hear are the chords you read."
+          "body": "Set a loop start and a loop end on the chart and playback repeats just that section while you play along. Slow down audio with the speed control to catch a fast change; the pitch stays where it was, so the chords you hear are the chords you read."
         },
         {
           "title": "Fix a chord by hand",
-          "body": "Detection is a strong first pass, not a final verdict. Any chord you disagree with is editable in place, so the chart you keep is the chart you trust."
+          "body": "Detection is a strong first pass, not a final verdict. Double-click any chord in the strip and type the corrected name — Enter saves it, Escape backs out. The chart you keep is the chart you trust."
         }
       ]
     },
@@ -85,23 +89,23 @@
   "faq": [
     {
       "question": "Is this song chord finder really free?",
-      "answer": "Yes. Chord detection, the editable timeline, transposition, the section loop and the speed control all run on your own device with no sign-up and no usage count. Only the cloud analysis, for songs your device cannot resolve cleanly, is part of the paid plans."
+      "answer": "Yes. Chord detection, the editable timeline, transposition with the capo readout, the section loop and the speed control all run on your own device with no sign-up and no usage count. Only the cloud analysis, for songs your device cannot resolve cleanly, is part of the paid plans."
     },
     {
       "question": "Which file formats can I upload?",
-      "answer": "Common audio files work: MP3, WAV, M4A and FLAC. The file is read in your browser for the free detection and is never uploaded anywhere. Video files are not supported; extract the audio track first."
+      "answer": "Common audio files work: MP3, WAV, M4A and FLAC, up to 150 MB. The file is read in your browser for the free detection and is never uploaded anywhere. Video files are not supported; extract the audio track first."
     },
     {
       "question": "Can it detect the key of the song?",
-      "answer": "It maps the chords, and the transposition control shifts them to any key you choose with a capo position shown alongside. The chart is built from the detected chords, so the key it shows is the key the chords spell out."
+      "answer": "Yes — the key is part of the result. Once the chart is built, the finder names the key the chords spell out (A minor, E major and the rest) above the strip, and the transpose control moves that key up or down a semitone at a time with a capo position shown alongside."
     },
     {
       "question": "What if a chord in the chart is wrong?",
-      "answer": "Edit it. Every chord in the timeline is editable, so one misheard passing chord does not spoil the chart. If a whole song comes back tangled, that is the case the paid cloud analysis is for."
+      "answer": "Edit it. Double-click any chord in the timeline, type the corrected name and press Enter — one misheard passing chord does not spoil the chart. If a whole song comes back tangled, that is the case the paid cloud analysis is for."
     },
     {
       "question": "Do I need to install anything?",
-      "answer": "No. It runs in a recent desktop or mobile browser. There is no app to download and nothing to install, and your saved charts stay tied to the browser you worked in."
+      "answer": "No. It runs in a recent desktop or mobile browser. There is no app to download and nothing to install; your corrections stay with the chart for the session you're working in."
     },
     {
       "question": "Something looks broken or a chord is badly wrong. Who do I tell?",
