@@ -109,6 +109,7 @@ export function cspRouteKey(pathname) {
 // default policy, so ad networks, partners' referral reports and API keys
 // restricted by referrer still see where the visitor came from. Must stay
 // behavior-identical to referrerPolicyFor in worker.backend.mjs.
+import { handleApi } from "./backend/api.mjs";
 export function referrerPolicyFor(requestUrl) {
   let host = "";
   try { host = new URL(requestUrl).hostname.toLowerCase(); } catch { /* unparsable: strictest */ return "same-origin"; }
@@ -160,7 +161,9 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    const api = await handleApi(request, env);
+if (api) return api;
+const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -179,6 +182,7 @@ export default {
     if (!preview) headers.set("X-Frame-Options", "DENY");
     else headers.delete("X-Frame-Options");
     headers.set("Referrer-Policy", referrerPolicyFor(request.url));
+    if (preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     headers.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
     if (env.CF_VERSION_METADATA?.id) headers.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
     const enforceScriptSrc = String(env.CSP_SCRIPT_SRC ?? "").toLowerCase() === "enforce";

@@ -70,7 +70,8 @@
             "cells": [
               "Price",
               "$0",
-              "$6.99/mo ($2.99 first month)"
+              "$6.99/mo ($2.99 first month)",
+              "$16.99/mo"
             ],
             "status": "unconfirmed",
             "recordKey": "price-row",
@@ -81,7 +82,8 @@
             "cells": [
               "Cloud analyses per month",
               "None",
-              "50"
+              "50",
+              "100"
             ],
             "status": "unconfirmed",
             "recordKey": "quota-row",
@@ -92,7 +94,8 @@
             "cells": [
               "Yearly option",
               "–",
-              "$69.99/year (save 17%)"
+              "$69.99/year (save 17%)",
+              "$150/year (save 26%)"
             ],
             "status": "unconfirmed",
             "recordKey": "yearly-row",

@@ -8,17 +8,52 @@
 // How a page uses it: the page (a server component) knows its language
 // (the resolved locale's code, or siteConfig.language) and passes
 // `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// renders `t.someKey`.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  toolDropTitle: "Drop a song here",
+  toolDropHint: "MP3, WAV, M4A or FLAC — picked from your device, never uploaded",
+  toolChooseFile: "Choose a song file",
+  toolChooseOther: "Choose a different song",
+  toolTrySample: "Try a sample song",
+  toolDetect: "Detect chords",
+  toolDetectWaiting: "Choose a song file first",
+  toolDetectReplace: "Detect chords again",
+  toolWorking: "Listening…",
+  toolStageDecode: "Decoding the song on your device",
+  toolStageListen: "Listening for chord changes",
+  toolStageMatch: "Matching chords",
+  toolStageKey: "Finding the key",
+  toolStatusEmpty: "Nothing analysed yet. Your file stays on your device.",
+  toolStatusSample: "Sample loaded — a short synthesised progression in C major.",
+  toolStatusDone: "Chart ready. Play it back and follow the chords.",
+  toolErrUnsupportedTitle: "That file is not an audio format this tool reads.",
+  toolErrUnsupportedFix: "Use an MP3, WAV, M4A or FLAC file. Video files are not supported.",
+  toolErrDecodeTitle: "The audio in this file would not decode.",
+  toolErrDecodeFix: "The file may be damaged or in an unusual codec. Try exporting it as MP3 or WAV and upload again.",
+  toolErrTooLarge: "This file is over 150 MB. Trim it or pick a smaller one.",
+  resultKey: "Key",
+  resultChords: "chords",
+  resultConfidence: "confidence",
+  resultPlay: "Play with chords",
+  resultPause: "Pause",
+  resultJump: "Jump to this chord",
+  resultEditChord: "Edit this chord",
+  resultTransposeLabel: "Transpose",
+  resultTransposeUp: "Transpose up one semitone",
+  resultTransposeDown: "Transpose down one semitone",
+  resultCapo: "Capo",
+  resultCapoHint: "semitones from the nut",
+  resultLoopStart: "Loop start here",
+  resultLoopEnd: "Loop end here",
+  resultLoopClear: "Clear loop",
+  resultSpeedLabel: "Speed",
+  resultReset: "Start over with a new song",
+  paywallLine: "Dense mix? Pro adds a stronger cloud analysis — 50 songs a month from $6.99.",
+  paywallCta: "See Pro",
+  headerSkip: "Skip to the chord tool",
+  footerNote: "Audio Tools is an independent, owner-run site. Free chord detection runs on your own device.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
