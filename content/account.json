@@ -5,10 +5,9 @@
   "heroText": "This page holds everything tied to your account: the chord charts you saved, the plan you are on, and the cloud analyses you have left this month. The free tool itself needs no account and runs in your browser on your own device.",
   "ctas": [
     {
-      "label": "Sign in to see your charts",
-      "href": "/account/",
-      "primary": true,
-      "action": "google_login"
+      "label": "Use the free tool",
+      "href": "/song-chord-finder/",
+      "primary": true
     },
     {
       "label": "Browse the plans",

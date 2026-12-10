@@ -1154,7 +1154,7 @@
         "actions": [
           {
             "do": "upload",
-            "target": "at-file",
+            "target": "file",
             "fixture": "music-wav"
           },
           {
@@ -1195,7 +1195,7 @@
         "actions": [
           {
             "do": "upload",
-            "target": "at-file",
+            "target": "file",
             "fixture": "music-wav"
           },
           {
@@ -1253,7 +1253,7 @@
         "actions": [
           {
             "do": "upload",
-            "target": "at-file",
+            "target": "file",
             "fixture": "text-csv"
           },
           {

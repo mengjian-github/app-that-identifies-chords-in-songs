@@ -295,7 +295,41 @@ export async function detectChords(
   let keyRoot = top.r, keyMode = top.mode;
   const tonicTriad = (r: number, mode: "major" | "minor") =>
     segments.some((sg) => sg.root === r && (mode === "major" ? sg.quality === "maj" || sg.quality === "maj7" || sg.quality === "7" : sg.quality === "min" || sg.quality === "min7"));
-  if (
+  // How much of the piece each candidate's tonic triad actually occupies.
+  const triadShare = (r: number, mode: "major" | "minor") => {
+    let secs = 0;
+    for (const sg of segments) if (sg.root === r && (mode === "major" ? sg.quality === "maj" || sg.quality === "maj7" || sg.quality === "7" : sg.quality === "min" || sg.quality === "min7")) secs += sg.end - sg.start;
+    return secs / Math.max(0.001, frames.length * frameDur);
+  };
+  // A wide pool: FFT bins and resampled playback rates shift the chroma enough
+  // that the true tonic can score well below the dominant on short clips.
+  const near = scores.filter((c) => top.s - c.s < 0.5);
+  const withTriad = near.filter((c) => c.mode === "major" && triadShare(c.r, c.mode) > 0.12);
+  // Krumhansl profiles alone cannot separate keys that share pitch content
+  // (a I–IV–V–I chart fits the dominant nearly as well as the tonic), so weigh
+  // the actual evidence: how much out-of-scale chroma a candidate would need
+  // (a G-major reading must pay for the F♮ a C-major song plays), how much of
+  // the piece the candidate's tonic triad plays, and whether the chart opens
+  // or closes on it — a piece almost always begins and ends on its tonic.
+  const scaleSum = (r: number, pc: number) => avg[(r + pc) % 12];
+  const chromaSum = avg.reduce((a, v) => a + v, 0) || 1;
+  const outOfScale = (r: number) =>
+    ([1, 3, 6, 8, 10] as const).reduce((a, pc) => a + Math.max(0, scaleSum(r, pc)), 0) / chromaSum;
+  const opening = segments.find((sg) => sg.chord !== "N");
+  const closing = [...segments].reverse().find((sg) => sg.chord !== "N");
+  let pick: { r: number; mode: "major" | "minor" } | null = null;
+  if (withTriad.length) {
+    const evidence = (c: { r: number; s: number }) =>
+      c.s - 1.8 * outOfScale(c.r) + triadShare(c.r, "major")
+        + (opening && c.r === opening.root ? 0.25 : 0)
+        + (closing && c.r === closing.root ? 0.08 : 0);
+    const sorted = [...withTriad].sort((a, b) => evidence(b) - evidence(a) || (b.s - a.s));
+    pick = { r: sorted[0].r, mode: sorted[0].mode };
+  }
+  if (pick) {
+    keyRoot = pick.r;
+    keyMode = pick.mode;
+  } else if (
     top.mode !== relative.mode && top.r % 12 === (relative.r + (relative.mode === "minor" ? 3 : 9)) % 12 && relative.s - top.s < 0.04
   ) {
     // Nearly tied relatives: the mode whose tonic chord is in the chart wins.

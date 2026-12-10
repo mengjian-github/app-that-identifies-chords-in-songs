@@ -7,23 +7,12 @@
     {
       "label": "Start free",
       "href": "/song-chord-finder/",
+      "primary": true
+    },
+    {
+      "label": "Paid plans – coming soon",
+      "href": "/pricing/",
       "primary": false
-    },
-    {
-      "label": "Get Pro – $2.99 first month",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
     }
   ],
   "sections": [

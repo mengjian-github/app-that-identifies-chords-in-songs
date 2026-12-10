@@ -48,14 +48,8 @@ export default function PricingPage() {
                     <h3>{item.title}</h3>
                     {PRICE_ROWS[item.title] ? <PriceLine row={PRICE_ROWS[item.title]} /> : null}
                     <Paragraphs text={item.body} />
-                    {item.title === "Pro" ? (
-                      <a className="ss-button" data-shipsite-checkout data-product="pro" href="/api/pay/checkout?tier=pro&billing=monthly">Start Pro — $2.99 first month</a>
-                    ) : item.title === "Pro yearly" ? (
-                      <a className="ss-button" data-shipsite-checkout data-product="pro" href="/api/pay/checkout?tier=pro&billing=annual">Start Pro yearly</a>
-                    ) : item.title === "Studio" ? (
-                      <a className="ss-button" data-shipsite-checkout data-product="studio" href="/api/pay/checkout?tier=studio&billing=monthly">Start Studio</a>
-                    ) : item.title === "Studio yearly" ? (
-                      <a className="ss-button" data-shipsite-checkout data-product="studio" href="/api/pay/checkout?tier=studio&billing=annual">Start Studio yearly</a>
+                    {item.title === "Pro" || item.title === "Pro yearly" || item.title === "Studio" || item.title === "Studio yearly" ? (
+                      <p className="ss-plan-soon">Paid plans — coming soon. The free tool needs no plan.</p>
                     ) : null}
                   </article>
                 ))}

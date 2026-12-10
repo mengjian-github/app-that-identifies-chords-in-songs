@@ -98,8 +98,6 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
   const onFiles = useCallback((files: FileList | null) => {
     const file = files?.[0];
     if (!file) return;
-    if (file.size > MAX_BYTES) { setErrKind("too_large"); setPhase("error"); return; }
-    if (!(file.type.startsWith("audio/") || AUDIO_RE.test(file.name))) { setErrKind("unsupported"); setPhase("error"); return; }
     if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
     objectUrl.current = URL.createObjectURL(file);
     setSrc(objectUrl.current);
@@ -109,6 +107,14 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
     setResult(null);
     setStatus("");
   }, []);
+
+  const onDetect = useCallback(() => {
+    if (phase === "working") return;
+    if (!pending || !fileName) { fileRef.current?.click(); return; }
+    if (pending.size > MAX_BYTES) { setErrKind("too_large"); setPhase("error"); return; }
+    if (!(pending.type.startsWith("audio/") || AUDIO_RE.test(pending.name))) { setErrKind("unsupported"); setPhase("error"); return; }
+    void analyse(pending);
+  }, [analyse, fileName, pending, phase]);
 
   const onSample = useCallback(async () => {
     setStatus(t.toolStatusSample);
@@ -169,7 +175,7 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
               id="at-file"
               name="at-file"
               type="file"
-              data-tool-input="at-file"
+              data-tool-input="file"
               accept="audio/*,.mp3,.wav,.m4a,.flac"
               className="ss-file-input"
               onChange={(e) => onFiles(e.target.files)}
@@ -180,10 +186,7 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
             <PrimaryAction
               className="primary chord-detect"
             aria-disabled={phase === "working" || !fileName ? "true" : undefined}
-            onClick={() => {
-              if (phase === "working" || !fileName) { fileRef.current?.click(); return; }
-              if (pending) void analyse(pending);
-            }}
+            onClick={onDetect}
             hint={t.toolDetectWaiting}
           >
             {phase === "working" ? t.toolWorking : t.toolDetect}
@@ -197,7 +200,7 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
           </p>
           <p className="ss-hint" role="status" aria-live="polite">{status || t.toolStatusEmpty}</p>
           {phase === "error" ? (
-            <div className="ss-error" role="alert">
+            <div className="ss-error" role="alert" data-tool-output data-state="error">
               <p>{errKind === "decode" ? t.toolErrDecodeTitle : errKind === "too_large" ? t.toolErrTooLarge : t.toolErrUnsupportedTitle}</p>
               <p>{errKind === "decode" ? t.toolErrDecodeFix : errKind === "too_large" ? t.toolErrTooLarge : t.toolErrUnsupportedFix}</p>
             </div>
