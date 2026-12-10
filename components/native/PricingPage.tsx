@@ -48,12 +48,12 @@ export default function PricingPage() {
                     <h3>{item.title}</h3>
                     {PRICE_ROWS[item.title] ? <PriceLine row={PRICE_ROWS[item.title]} /> : null}
                     <Paragraphs text={item.body} />
-                    {item.title === "Pro" || item.title === "Pro yearly" || item.title === "Studio" || item.title === "Studio yearly" ? (
-                      <p className="ss-plan-soon">Paid plans — coming soon. The free tool needs no plan.</p>
-                    ) : null}
                   </article>
                 ))}
               </div>
+            ) : null}
+            {section.items?.length ? (
+              <p className="ss-plan-soon">Paid plans — coming soon. The free tool needs no plan.</p>
             ) : null}
             {section.table ? (
               <div className="ss-table-wrap">

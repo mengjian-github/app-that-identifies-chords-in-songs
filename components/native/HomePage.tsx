@@ -45,6 +45,11 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           title={content.title ?? "Find the chords in any song"}
           action={<a className="ss-button" href="#chord-tool">Detect chords in your song</a>}
         />
+        {content.lastCheckedAt ? (
+          <p className="ss-updated">
+            Last updated: <time dateTime={content.lastCheckedAt}>{content.lastCheckedAt}</time>
+          </p>
+        ) : null}
       </main>
       <SiteFooter />
     </>

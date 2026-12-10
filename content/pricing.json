@@ -1,5 +1,5 @@
 {
-  "title": "Pricing – Free Chord Finder, Paid Cloud Analysis",
+  "title": "Chord Recognition App Pricing – Free Chord Finder, Paid Cloud Analysis",
   "description": "Free chord detection on your own device, no sign-up. Paid plans add cloud analysis: Pro at $6.99/mo for 50 analyses, Studio at $16.99/mo for 100.",
   "h1": "Audio Tools pricing",
   "heroText": "The chord finder is free and stays free: it runs on your device with no sign-up and no count. The paid plans exist for one thing, a stronger cloud analysis for songs your device cannot resolve cleanly. Pick the plan that matches how often you need it.",
@@ -31,7 +31,7 @@
         },
         {
           "title": "Pro yearly",
-          "body": "$5.83/month, billed $69.99 yearly. Save 17% against monthly. 50 cloud analyses a month."
+          "body": "$5.83/month, billed $69.99 yearly. Save 17% against monthly. Same 50-analysis monthly allowance as Pro."
         },
         {
           "title": "Studio",
@@ -39,7 +39,7 @@
         },
         {
           "title": "Studio yearly",
-          "body": "$12.50/month, billed $150 yearly. Save 26% against monthly. 100 cloud analyses a month."
+          "body": "$12.50/month, billed $150 yearly. Save 26% against monthly. Same 100-analysis monthly allowance as Studio."
         }
       ]
     },

@@ -16,9 +16,25 @@ export default function CookiesPage() {
             <h1>{content.h1}</h1>
             <p className="ss-lead"><Rich text={content.heroText} /></p>
           </header>
+          {content.ctas?.length ? (
+            <p className="ss-legal-ctas">
+              {content.ctas.map((cta) => (
+                <a key={cta.href} className="ss-button" href={cta.href}>{cta.label}</a>
+              ))}
+            </p>
+          ) : null}
           {content.sections.map((section) => (
             <Section key={section.id} id={section.id} title={section.title}>
               {section.body ? <Paragraphs text={section.body} /> : null}
+              {section.items?.length ? (
+                <ul className="ss-points-list">
+                  {section.items.map((item) => (
+                    <li key={item.title}>
+                      <strong>{item.title}</strong> — <Rich text={item.body} />
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               {section.table ? (
                 <div className="ss-table-wrap">
                   <table className="ss-table">

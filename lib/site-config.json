@@ -6,511 +6,374 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Audio Tools – App That Identifies Chords in Songs",
-    "description": "Audio Tools listens to your song file and returns a chord timeline synced to the audio — editable, transposable to any key, loopable per section. Free, no sign-up.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:5599dd665269334c04cea55e43583be42ed85c7b52744516e3ca15266c3136f7",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/song-chord-finder/",
-    "contentKey": "song-chord-finder",
-    "title": "Song Chord Finder – Identify Chords of Any Song Free",
-    "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
-    "index": true,
-    "canonical": "/song-chord-finder/",
-    "navLabel": "Song Chord Finder",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/song-chord-finder/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8dd61da40dff732e2f6fc2b100209c5cd34f6c8bf44098a0c3345c8750dabf8b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:1b347f8ba46e6465ef2aa34ab5a4511847ff6dc6f1240cb6072466bd9d378f00",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing – Free Chord Finder, Paid Cloud Analysis",
-    "description": "Free chord detection on your own device, no sign-up. Paid plans add cloud analysis: Pro at $6.99/mo for 50 analyses, Studio at $16.99/mo for 100.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "7bb9c6e1b7667e9acc94b6c23f56291d64648b8fbd3d74b98c352a55ad4df5e2",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:326bf4cfd3327342bdbab0df588064cc547ffea0ec13028aaaad15ee1358f9fa",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About Audio Tools",
-    "description": "Audio Tools is an independent, owner-run site with a browser-based chord finder. How it works, what it does not do, and who runs it.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a0aab8e1a4c5b8f45180f85d650feedf7eb6be01acaaa10e44c46315aa01f2a4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a593db1e5a9409482939ff4a4c7c7f268ad19700c63b2353c2808ee3e1683197",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Audio Tools",
-    "description": "Write to Audio Tools about a wrong-looking result, a missing feature, a billing question or a privacy request. The message form reaches the owner directly.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8d8554fc46ecdddb89d4bf3925d5bc61ed9b3be63d8621d7f0374688e2ff9420",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:11774f5b1f154b3b8849ac776a59d7fe55e0767185405e553469fd1658c1e50d",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy",
-    "description": "How Audio Tools handles your audio: free detection stays on your device and uploads nothing; paid cloud analysis sends the file to the site's server.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "950916ed1177e4dec57dd5bdb90a4f7984dbb07f7a06c6cf4d65c51d18e4d403",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:17fcfc3b2035d90de181910c6f12351ecc857ee7b60fc21a864bd2288b41c093",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Audio Tools – Terms of Use",
-    "description": "The terms that govern your use of Audio Tools, the free on-device chord finder and its paid cloud analysis plans.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "473b4b585bef02fa9184faee9fde70bc8816bd5281833bf0beac07aebd831786",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3734c317d51644cabf4ddb07f6c338cc34ef2236a0cb6a0a28e23edd8c6c0258",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Audio Tools – Cookie Policy",
-    "description": "What Audio Tools stores in your browser, what stays on your device, and how to clear it.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Audio Tools – Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ca6c40e2d164e9b47c5dae272da17e7f810d1e0cddd6c692eec459a372c159e4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3dc26f39ff3202064a016c6077ed677aa83084a14b2a0d32706e9714a9508efd",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Audio Tools – Refund Policy",
-    "description": "How cancellation and refunds work for Audio Tools plans, and how to ask for one.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Audio Tools – Refund Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "650f3ca9a6d9bf484cbfabc6632912ceb07168bdbe2f3c0a031bcddacc51ec2d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:0745e0bd08fed53c92ea712c86ec59068941b07bf3cd8114264ab6f41c20fe90",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-10"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Audio Tools – App That Identifies Chords in Songs",
+      "description": "Audio Tools listens to your song file and returns a chord timeline synced to the audio — editable, transposable to any key, loopable per section. Free, no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:5599dd665269334c04cea55e43583be42ed85c7b52744516e3ca15266c3136f7",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/song-chord-finder/",
+      "contentKey": "song-chord-finder",
+      "title": "Song Chord Finder – Identify Chords of Any Song Free",
+      "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
+      "index": true,
+      "canonical": "/song-chord-finder/",
+      "navLabel": "Song Chord Finder",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/song-chord-finder/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8dd61da40dff732e2f6fc2b100209c5cd34f6c8bf44098a0c3345c8750dabf8b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:1b347f8ba46e6465ef2aa34ab5a4511847ff6dc6f1240cb6072466bd9d378f00",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing – Free Chord Finder, Paid Cloud Analysis",
+      "description": "Free chord detection on your own device, no sign-up. Paid plans add cloud analysis: Pro at $6.99/mo for 50 analyses, Studio at $16.99/mo for 100.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "7bb9c6e1b7667e9acc94b6c23f56291d64648b8fbd3d74b98c352a55ad4df5e2",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:326bf4cfd3327342bdbab0df588064cc547ffea0ec13028aaaad15ee1358f9fa",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Audio Tools",
+      "description": "Audio Tools is an independent, owner-run site with a browser-based chord finder. How it works, what it does not do, and who runs it.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a0aab8e1a4c5b8f45180f85d650feedf7eb6be01acaaa10e44c46315aa01f2a4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a593db1e5a9409482939ff4a4c7c7f268ad19700c63b2353c2808ee3e1683197",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Audio Tools",
+      "description": "Write to Audio Tools about a wrong-looking result, a missing feature, a billing question or a privacy request. The message form reaches the owner directly.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8d8554fc46ecdddb89d4bf3925d5bc61ed9b3be63d8621d7f0374688e2ff9420",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:11774f5b1f154b3b8849ac776a59d7fe55e0767185405e553469fd1658c1e50d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy",
+      "description": "How Audio Tools handles your audio: free detection stays on your device and uploads nothing; paid cloud analysis sends the file to the site's server.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "950916ed1177e4dec57dd5bdb90a4f7984dbb07f7a06c6cf4d65c51d18e4d403",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:17fcfc3b2035d90de181910c6f12351ecc857ee7b60fc21a864bd2288b41c093",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Audio Tools – Terms of Use",
+      "description": "The terms that govern your use of Audio Tools, the free on-device chord finder and its paid cloud analysis plans.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "473b4b585bef02fa9184faee9fde70bc8816bd5281833bf0beac07aebd831786",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3734c317d51644cabf4ddb07f6c338cc34ef2236a0cb6a0a28e23edd8c6c0258",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Audio Tools – Cookie Policy",
+      "description": "What Audio Tools stores in your browser, what stays on your device, and how to clear it.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Audio Tools – Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ca6c40e2d164e9b47c5dae272da17e7f810d1e0cddd6c692eec459a372c159e4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3dc26f39ff3202064a016c6077ed677aa83084a14b2a0d32706e9714a9508efd",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Audio Tools – Refund Policy",
+      "description": "How cancellation and refunds work for Audio Tools plans, and how to ask for one.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Audio Tools – Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "650f3ca9a6d9bf484cbfabc6632912ceb07168bdbe2f3c0a031bcddacc51ec2d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0745e0bd08fed53c92ea712c86ec59068941b07bf3cd8114264ab6f41c20fe90",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-10"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Song Chord Finder",
-    "href": "/song-chord-finder/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Song Chord Finder",
+      "href": "/song-chord-finder/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#2a1812",
-  "surface": "#3a231a",
-  "text": "#f5ead9",
-  "accent": "#f2c14e",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "One lamp-lit bench per job: every page is a single committed",
-  "navigationModel": "A conventional 64px header: mark and wordmark left, four lin",
-  "heroComposition": "Two lines, left to the content edge: the keyword headline at",
-  "radiusFamily": "Panels and the tool bench 10px, controls and inputs 8px, cha",
-  "buttonGeometry": "Primary: 48px tall, solid lamp-gold fill #f2c14e, mahogany i",
-  "surfaceTreatment": "Depth from tone steps only: mahogany field #2a1812, one step",
-  "backgroundTexture": "None. The only texture on any page is the tool's own output",
-  "dataDisplay": "Chord cells are the site's data look everywhere: pale paper",
-  "iconLanguage": "20px grid, 1.75px round-cap line icons in the text colour: u",
-  "sectionSequence": [
-    "tool-bench-first-screen",
-    "promise",
-    "capabilities-with-steps",
-    "faq",
-    "closing-back-to-the-tool",
-    "footer"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The gold playhead sweeps the chart strip in sync with playba",
-    "Chart cells tick in one by one as detection resolves each se",
-    "The primary button's label morphs through its states — Choos"
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#2a1812",
     "surface": "#3a231a",
     "text": "#f5ead9",
     "accent": "#f2c14e",
-    "secondary": "#c3a892",
-    "gradient": {
-      "angle": 195,
-      "from": "#422c19",
-      "to": "#664b24"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One lamp-lit bench per job: every page is a single committed",
+    "navigationModel": "A conventional 64px header: mark and wordmark left, four lin",
+    "heroComposition": "Two lines, left to the content edge: the keyword headline at",
+    "radiusFamily": "Panels and the tool bench 10px, controls and inputs 8px, cha",
+    "buttonGeometry": "Primary: 48px tall, solid lamp-gold fill #f2c14e, mahogany i",
+    "surfaceTreatment": "Depth from tone steps only: mahogany field #2a1812, one step",
+    "backgroundTexture": "None. The only texture on any page is the tool's own output",
+    "dataDisplay": "Chord cells are the site's data look everywhere: pale paper",
+    "iconLanguage": "20px grid, 1.75px round-cap line icons in the text colour: u",
+    "sectionSequence": [
+      "tool-bench-first-screen",
+      "promise",
+      "capabilities-with-steps",
+      "faq",
+      "closing-back-to-the-tool",
+      "footer"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The gold playhead sweeps the chart strip in sync with playba",
+      "Chart cells tick in one by one as detection resolves each se",
+      "The primary button's label morphs through its states — Choos"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#2a1812",
+      "surface": "#3a231a",
+      "text": "#f5ead9",
+      "accent": "#f2c14e",
+      "secondary": "#c3a892",
+      "gradient": {
+        "angle": 195,
+        "from": "#422c19",
+        "to": "#664b24"
+      },
+      "font": "'Hanken Grotesk', 'Segoe UI', Arial, sans-serif",
+      "headingFont": "'Zilla Slab', Georgia, 'Times New Roman', serif"
     },
-    "font": "'Hanken Grotesk', 'Segoe UI', Arial, sans-serif",
-    "headingFont": "'Zilla Slab', Georgia, 'Times New Roman', serif"
-  },
-  "variantDefaults": {
-    "hero": "Two lines left to the content edge: display-size h1 on one l",
-    "tool": "One bounded bench, tone step above the field; controls are c",
-    "cards": "Definition rows: title over one sentence, no boxes, no icon",
-    "steps": "Plain numbers at body size in a narrow left column, title an",
-    "faq": "Question over answer, no boxes, items separated by space",
-    "table": "Single header rule, tabular numerals, row cards on a phone",
-    "media": "Unframed column figure with a small quiet caption underneath",
-    "toast": "One live line at the bench's foot, role=status, replacing th",
-    "actions": "One underlined verb line pointing back to this page's tool",
-    "dropzone": "The drop well: 160px+ tall dashed-edge well, upload-tray ico",
-    "field": "44px input on the #452b20 fill with a 1.5px #4d3126 edge, la",
-    "select": "Same geometry as the field with the native picker replaced:"
-  },
-  "aestheticDirection": "practice lamp",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "Two lines left to the content edge: display-size h1 on one l",
+      "tool": "One bounded bench, tone step above the field; controls are c",
+      "cards": "Definition rows: title over one sentence, no boxes, no icon",
+      "steps": "Plain numbers at body size in a narrow left column, title an",
+      "faq": "Question over answer, no boxes, items separated by space",
+      "table": "Single header rule, tabular numerals, row cards on a phone",
+      "media": "Unframed column figure with a small quiet caption underneath",
+      "toast": "One live line at the bench's foot, role=status, replacing th",
+      "actions": "One underlined verb line pointing back to this page's tool",
+      "dropzone": "The drop well: 160px+ tall dashed-edge well, upload-tray ico",
+      "field": "44px input on the #452b20 fill with a 1.5px #4d3126 edge, la",
+      "select": "Same geometry as the field with the native picker replaced:"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Chords for the song you picked tonight",
-    "lede": "Drop in a song and get its chords back as a timeline that plays along — editable, transposable, free."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "practice lamp",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.2
       },
-      {
-        "type": "row",
-        "variant": "lamp stage: the first screen's one committed field",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "keyword headline on one line plus a single-sentence lede, se",
-                "emphasis": "lead"
-              },
-              {
-                "type": "tool",
-                "variant": "one lamp-lit bench spanning the content width: drop well and",
-                "capability": "chord-chart-detector",
-                "motion": "the gold playhead sweeps the chart cells while the chart pla"
-              },
-              {
-                "type": "toast",
-                "variant": "one live status line at the bench's foot, role=status",
-                "label": "Drop a song file to begin"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "promise band",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "source": "promise",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "definition rows: a chord-cell header over one sentence, no b",
-                "source": "promise"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "capabilities band",
-        "children": [
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "prose",
-                "source": "capabilities",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "three numbered steps at body size, plain numbers in a narrow",
-                "source": "capabilities"
-              },
-              {
-                "type": "cards",
-                "variant": "five definition rows in two balanced columns, no boxes, no i",
-                "source": "capabilities"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "questions band",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "faq",
-                "variant": "questions in two balanced columns, question over answer, no",
-                "source": "faq"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "closing band",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "actions",
-                "variant": "one underlined verb line that hands the reader back to the t",
-                "motion": "none"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/song-chord-finder/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Chords for the song you picked tonight",
+      "lede": "Drop in a song and get its chords back as a timeline that plays along — editable, transposable, free."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -519,7 +382,7 @@
         },
         {
           "type": "row",
-          "variant": "finder stage: same lamp field as home",
+          "variant": "lamp stage: the first screen's one committed field",
           "children": [
             {
               "type": "group",
@@ -527,18 +390,19 @@
               "children": [
                 {
                   "type": "hero",
-                  "variant": "h1 naming the finder plus a one-sentence lead, left to the c",
+                  "variant": "keyword headline on one line plus a single-sentence lede, se",
                   "emphasis": "lead"
                 },
                 {
                   "type": "tool",
-                  "variant": "the same lamp-lit bench as home, preset for this variant — p",
+                  "variant": "one lamp-lit bench spanning the content width: drop well and",
                   "capability": "chord-chart-detector",
-                  "motion": "playhead sweep while the chart plays"
+                  "motion": "the gold playhead sweeps the chart cells while the chart pla"
                 },
                 {
                   "type": "toast",
-                  "variant": "one live status line at the bench's foot"
+                  "variant": "one live status line at the bench's foot, role=status",
+                  "label": "Drop a song file to begin"
                 }
               ]
             }
@@ -546,7 +410,35 @@
         },
         {
           "type": "row",
-          "variant": "support band",
+          "variant": "promise band",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "promise",
+                  "emphasis": "lead"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "definition rows: a chord-cell header over one sentence, no b",
+                  "source": "promise"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "variant": "capabilities band",
           "children": [
             {
               "type": "group",
@@ -554,7 +446,7 @@
               "children": [
                 {
                   "type": "prose",
-                  "source": "tool-support",
+                  "source": "capabilities",
                   "emphasis": "lead"
                 }
               ]
@@ -565,132 +457,13 @@
               "children": [
                 {
                   "type": "steps",
-                  "variant": "numbered steps at body size",
-                  "source": "tool-support"
+                  "variant": "three numbered steps at body size, plain numbers in a narrow",
+                  "source": "capabilities"
                 },
                 {
                   "type": "cards",
-                  "variant": "definition rows in two balanced columns",
-                  "source": "tool-support"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "limits band",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "limits",
-                  "emphasis": "lead"
-                },
-                {
-                  "type": "cards",
-                  "variant": "definition rows in two balanced columns, quiet tone",
-                  "source": "limits"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "why-local band",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "why-local",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "media",
-                  "variant": "unframed column figure, small quiet caption underneath",
-                  "source": "why-local"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "closing band",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "actions",
-                  "variant": "one underlined verb line linking back to the bench above"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "variant": "plans stage",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one-line h1 and one short line, billing toggle beside them",
-                  "emphasis": "lead"
-                },
-                {
-                  "type": "cards",
-                  "variant": "plan cards side by side, every price visible at 1440 on one",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "comparison band",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "table",
-                  "variant": "header rule only, tabular numerals, recommended column tinte",
-                  "source": "comparison",
-                  "mobilePresentation": "cards"
+                  "variant": "five definition rows in two balanced columns, no boxes, no i",
+                  "source": "capabilities"
                 }
               ]
             }
@@ -706,7 +479,7 @@
               "children": [
                 {
                   "type": "faq",
-                  "variant": "collapsed questions, question over answer, no boxes",
+                  "variant": "questions in two balanced columns, question over answer, no",
                   "source": "faq"
                 }
               ]
@@ -714,69 +487,17 @@
           ]
         },
         {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
           "type": "row",
-          "variant": "about stage",
+          "variant": "closing band",
           "children": [
             {
               "type": "group",
               "span": 12,
               "children": [
                 {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "how-it-works",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "quiet aside column",
-                  "source": "what-it-does-not-do"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "who band",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "reading column with the contact link inline in the sentence",
-                  "source": "who-runs-it",
-                  "emphasis": "lead"
+                  "type": "actions",
+                  "variant": "one underlined verb line that hands the reader back to the t",
+                  "motion": "none"
                 }
               ]
             }
@@ -788,631 +509,930 @@
       ]
     }
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "variant": "contact stage",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "four definition rows, title over one sentence",
-                  "source": "what-to-write"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "cannot-help band",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "centred reading column",
-                  "source": "what-we-cannot-help-with"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
+  "routeCompositions": {
+    "/song-chord-finder/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "variant": "finder stage: same lamp field as home",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "h1 naming the finder plus a one-sentence lead, left to the c",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "tool",
+                    "variant": "the same lamp-lit bench as home, preset for this variant — p",
+                    "capability": "chord-chart-detector",
+                    "motion": "playhead sweep while the chart plays"
+                  },
+                  {
+                    "type": "toast",
+                    "variant": "one live status line at the bench's foot"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "support band",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "tool-support",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "numbered steps at body size",
+                    "source": "tool-support"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "definition rows in two balanced columns",
+                    "source": "tool-support"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "limits band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "limits",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "definition rows in two balanced columns, quiet tone",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "why-local band",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "why-local",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "unframed column figure, small quiet caption underneath",
+                    "source": "why-local"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "closing band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "actions",
+                    "variant": "one underlined verb line linking back to the bench above"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "variant": "plans stage",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one-line h1 and one short line, billing toggle beside them",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "plan cards side by side, every price visible at 1440 on one",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "comparison band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "header rule only, tabular numerals, recommended column tinte",
+                    "source": "comparison",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "questions band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "faq",
+                    "variant": "collapsed questions, question over answer, no boxes",
+                    "source": "faq"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "variant": "about stage",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-it-works",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "quiet aside column",
+                    "source": "what-it-does-not-do"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "who band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "reading column with the contact link inline in the sentence",
+                    "source": "who-runs-it",
+                    "emphasis": "lead"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "variant": "contact stage",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four definition rows, title over one sentence",
+                    "source": "what-to-write"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "cannot-help band",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "centred reading column",
+                    "source": "what-we-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "variant": "account stage",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "saved charts as rows of data: song, date, key, chart-first",
+                    "source": "saved-charts"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "quiet reference column",
+                    "source": "reading-a-chart"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "plan band",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "plan and allowance as labelled facts, figures large",
+                    "source": "plan-and-usage"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "billing-on-your-account"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  },
+                  {
+                    "type": "stack",
+                    "variant": "reading column",
+                    "children": [
+                      {
+                        "type": "prose",
+                        "source": "free-lane"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "cloud-lane"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "contact-messages"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "payments"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  },
+                  {
+                    "type": "stack",
+                    "variant": "reading column",
+                    "children": [
+                      {
+                        "type": "prose",
+                        "source": "what-the-service-is"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "your-content"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "acceptable-use"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "no-warranty"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "liability"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "changes-and-termination"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  },
+                  {
+                    "type": "stack",
+                    "variant": "reading column",
+                    "children": [
+                      {
+                        "type": "prose",
+                        "source": "what-we-store"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "what-we-do-not-use"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "clearing"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "one line and one sentence"
+                  },
+                  {
+                    "type": "stack",
+                    "variant": "reading column",
+                    "children": [
+                      {
+                        "type": "prose",
+                        "source": "cancelling"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "when-we-refund"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "intro-offer"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     }
   },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "variant": "account stage",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "saved charts as rows of data: song, date, key, chart-first",
-                  "source": "saved-charts"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "quiet reference column",
-                  "source": "reading-a-chart"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "variant": "plan band",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "plan and allowance as labelled facts, figures large",
-                  "source": "plan-and-usage"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "billing-on-your-account"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                },
-                {
-                  "type": "stack",
-                  "variant": "reading column",
-                  "children": [
-                    {
-                      "type": "prose",
-                      "source": "free-lane"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "cloud-lane"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "contact-messages"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "payments"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                },
-                {
-                  "type": "stack",
-                  "variant": "reading column",
-                  "children": [
-                    {
-                      "type": "prose",
-                      "source": "what-the-service-is"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "your-content"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "acceptable-use"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "no-warranty"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "liability"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "changes-and-termination"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                },
-                {
-                  "type": "stack",
-                  "variant": "reading column",
-                  "children": [
-                    {
-                      "type": "prose",
-                      "source": "what-we-store"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "what-we-do-not-use"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "clearing"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 12,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "one line and one sentence"
-                },
-                {
-                  "type": "stack",
-                  "variant": "reading column",
-                  "children": [
-                    {
-                      "type": "prose",
-                      "source": "cancelling"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "when-we-refund"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "intro-offer"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "chord-chart-detector",
-    "title": "Chord detector",
-    "jtbd": "Detects the chords in an uploaded song file and returns a chord timeline synced to the audio, editable per chord, transposable to any key with capo display, playable with section loop and speed control, computed entirely in the browser.",
-    "inputs": [
-      {
-        "id": "file",
-        "kind": "file",
-        "label": "Song file",
-        "required": true,
-        "typical": {
-          "kind": "song",
-          "profile": "a complete 3–5 min MP3, WAV, M4A or FLAC with vocals, 4–10 MB"
+    {
+      "id": "chord-chart-detector",
+      "title": "Chord detector",
+      "jtbd": "Detects the chords in an uploaded song file and returns a chord timeline synced to the audio, editable per chord, transposable to any key with capo display, playable with section loop and speed control, computed entirely in the browser.",
+      "inputs": [
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Song file",
+          "required": true,
+          "typical": {
+            "kind": "song",
+            "profile": "a complete 3–5 min MP3, WAV, M4A or FLAC with vocals, 4–10 MB"
+          }
         }
-      }
-    ],
-    "output": {
-      "label": "Chord timeline",
-      "description": "A strip of chord cells synced to the song's clock under a gold playhead, each cell editable inline and dotted when confidence is low; a key line naming the detected key (transposed key reads with shar"
-    },
-    "acceptance": [
-      {
-        "id": "detect-and-play",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "file",
-            "fixture": "music-wav"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "success",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "C major"
-          },
-          {
-            "do": "click",
-            "target": "[data-play]"
-          },
-          {
-            "do": "expect-audio"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-play]",
-            "attr": "aria-label",
-            "equals": "Pause"
-          }
-        ]
+      ],
+      "output": {
+        "label": "Chord timeline",
+        "description": "A strip of chord cells synced to the song's clock under a gold playhead, each cell editable inline and dotted when confidence is low; a key line naming the detected key (transposed key reads with shar"
       },
-      {
-        "id": "transpose-and-loop",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "file",
-            "fixture": "music-wav"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "success",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "click",
-            "target": "[data-transpose-up]"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "C#"
-          },
-          {
-            "do": "click",
-            "target": "[data-loop-start]"
-          },
-          {
-            "do": "click",
-            "target": "[data-loop-end]"
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-loop-marker]",
-            "min": 2
-          },
-          {
-            "do": "select",
-            "target": "[data-speed]",
-            "value": "0.75"
-          },
-          {
-            "do": "expect-audio"
-          }
-        ]
-      },
-      {
-        "id": "not-an-audio-file",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "MP3, WAV, M4A or FLAC"
-          }
-        ],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "file",
-            "fixture": "text-csv"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          }
-        ],
-        "expectedState": "error"
-      },
-      {
-        "id": "file-test-music",
-        "given": {},
-        "expect": [
-          {
-            "kind": "non-empty"
-          }
-        ],
-        "files": {
-          "file": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
+      "acceptance": [
+        {
+          "id": "detect-and-play",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "file",
+              "fixture": "music-wav"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "C major"
+            },
+            {
+              "do": "click",
+              "target": "[data-play]"
+            },
+            {
+              "do": "expect-audio"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-play]",
+              "attr": "aria-label",
+              "equals": "Pause"
+            }
+          ]
         },
-        "expectedState": "success",
-        "platformNote": "Added by Shipsite: no successful case uploaded a file to file, so this one plays the platform's test music, known answer C major, Camelot 8B, 120 BPM, 4 s; its .wav bytes are a placeholder the platform replaces with that music."
-      }
+        {
+          "id": "transpose-and-loop",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "file",
+              "fixture": "music-wav"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "click",
+              "target": "[data-transpose-up]"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "C#"
+            },
+            {
+              "do": "click",
+              "target": "[data-loop-start]"
+            },
+            {
+              "do": "click",
+              "target": "[data-loop-end]"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-loop-marker]",
+              "min": 2
+            },
+            {
+              "do": "select",
+              "target": "[data-speed]",
+              "value": "0.75"
+            },
+            {
+              "do": "expect-audio"
+            }
+          ]
+        },
+        {
+          "id": "not-an-audio-file",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "MP3, WAV, M4A or FLAC"
+            }
+          ],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "file",
+              "fixture": "text-csv"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            }
+          ],
+          "expectedState": "error"
+        },
+        {
+          "id": "file-test-music",
+          "given": {},
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success",
+          "platformNote": "Added by Shipsite: no successful case uploaded a file to file, so this one plays the platform's test music, known answer C major, Camelot 8B, 120 BPM, 4 s; its .wav bytes are a placeholder the platform replaces with that music."
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Detection runs entirely in the visitor's browser on an open chord-recognition model loaded with the page; the audio file never leaves the device. Cloud analysis is a separate, paid server lane sold on"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Detects the chords in an uploaded song file and returns a chord timeline synced to the audio, editable per chord, transposable to any key with capo display, playable with section loop and speed control, computed entirely in the browser."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Detection runs entirely in the visitor's browser on an open chord-recognition model loaded with the page; the audio file never leaves the device. Cloud analysis is a separate, paid server lane sold on"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Detects the chords in an uploaded song file and returns a chord timeline synced to the audio, editable per chord, transposable to any key with capo display, playable with section loop and speed control, computed entirely in the browser."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "fac27317e9881148356ec42248b06fd422d5b8b312096b58bf6108a5d0e6abfa",
   "assetPlan": [
-  {
-    "path": "/images/entities/price-row.svg",
-    "subject": "Price",
-    "purpose": "",
-    "alt": "Price",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "price-row",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/quota-row.svg",
-    "subject": "Cloud analyses per month",
-    "purpose": "",
-    "alt": "Cloud analyses per month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "quota-row",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/yearly-row.svg",
-    "subject": "Yearly option",
-    "purpose": "",
-    "alt": "Yearly option",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "yearly-row",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/price-row.svg",
+      "subject": "Price",
+      "purpose": "",
+      "alt": "Price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "price-row",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/quota-row.svg",
+      "subject": "Cloud analyses per month",
+      "purpose": "",
+      "alt": "Cloud analyses per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "quota-row",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/yearly-row.svg",
+      "subject": "Yearly option",
+      "purpose": "",
+      "alt": "Yearly option",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "yearly-row",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#2a1812;--surface:#3a231a;--surface-alt:#452b20;--text:#f5ead9;--text-quiet:#c3a892;--accent:#f2c14e;--on-accent:#2a1812;--line:#4d3126;--radius:10px;--radius-small:8px;--font-display:'Zilla Slab',Georgia,'Times New Roman',serif;--font-body:'Hanken Grotesk','Segoe UI',Arial,sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-body);line-height:1.65}h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-0.01em;text-wrap:balance}p{text-wrap:pretty}::selection{background:#f2c14e;color:#2a1812}:focus-visible{outline:2px solid #f2c14e;outline-offset:2px;border-radius:4px}a{color:#f2c14e;text-decoration-color:#8a6d3a}button.ss-primary{background:#f2c14e;color:#2a1812;border:0;border-radius:8px;min-height:48px;padding:0 24px;font-weight:600;cursor:pointer}button.ss-primary:hover{background:#eab535}button.ss-primary:active{background:#dfa62a}button.ss-primary[aria-disabled='true']{background:#f2c14e;opacity:0.38;cursor:default}button.ss-secondary{background:transparent;color:#f5ead9;border:2px solid #4d3126;border-radius:8px;min-height:44px;padding:0 18px;cursor:pointer}button.ss-secondary:hover{border-color:#f2c14e;color:#f2c14e}button.ss-secondary:active{background:#452b20}.ss-quiet-action{color:#f2c14e;text-decoration:underline;text-underline-offset:3px}.ss-quiet-action:hover{text-decoration-thickness:2px}.ss-drop{background:#2e1b14;border:2px dashed #4d3126;border-radius:10px;min-height:160px;display:grid;place-items:center;gap:8px;text-align:center;cursor:pointer}.ss-drop:hover,.ss-drop.is-dragover{border-color:#f2c14e;background:#33200f}.ss-drop input{appearance:none}.ss-field{background:#452b20;border:1.5px solid #4d3126;border-radius:8px;min-height:44px;color:#f5ead9;padding:0 12px}.ss-field:hover{border-color:#6b4535}.ss-field:focus{border-color:#f2c14e;outline:none}.ss-select-wrap{position:relative}.ss-select-wrap svg{position:absolute;right:12px;top:50%;transform:translateY(-50%);pointer-events:none}.ss-slider{-webkit-appearance:none;appearance:none;height:4px;border-radius:2px;background:#4d3126;cursor:pointer}.ss-slider::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#f2c14e;border:2px solid #2a1812}.ss-slider::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#f2c14e;border:2px solid #2a1812}.ss-play{background:transparent;border:2px solid #4d3126;border-radius:50%;width:44px;height:44px;display:grid;place-items:center;color:#f5ead9;cursor:pointer}.ss-play:hover{border-color:#f2c14e;color:#f2c14e}.ss-play[aria-pressed='true']{border-color:#f2c14e;color:#f2c14e;background:#33200f}input[type='checkbox'],input[type='radio']{accent-color:#f2c14e;width:18px;height:18px}@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "chord-chart-detector"
+    "executableCapabilityIds": [
+      "chord-chart-detector"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "Song Chord Finder",
-        "href": "/song-chord-finder/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Song Chord Finder",
+          "href": "/song-chord-finder/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Audio Tools is an independent site and is not affiliated with Chordify, Moises, Chord ai or any other chord app. Detected chords are an automated estimate — play along once and fix what your ear catches.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
     ]
   }
-],
-  "footerNote": "Audio Tools is an independent site and is not affiliated with Chordify, Moises, Chord ai or any other chord app. Detected chords are an automated estimate — play along once and fix what your ear catches."
 }

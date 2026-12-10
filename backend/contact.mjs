@@ -14,7 +14,10 @@ export async function contactRoute(request, env, json) {
   for (const [key, at] of recent) if (now - at > WINDOW_MS) recent.delete(key);
   if (recent.has(ip)) return json({ error: "rate_limited" }, 429);
   recent.set(ip, now);
-  await env.DB.prepare("INSERT INTO shipsite_contact_messages (email, message) VALUES (?, ?)")
-    .bind(email, message).run();
+  const name = String(body?.name ?? "").trim().slice(0, 200);
+  await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, datetime('now'))")
+    .bind("msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8))).map((b) => b.toString(16).padStart(2, "0")).join(""),
+      new URL(request.url).searchParams.get("path") ?? new URL(request.url).pathname,
+      JSON.stringify({ name, email, message })).run();
   return json({ ok: true });
 }
