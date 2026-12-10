@@ -7,6 +7,7 @@
 // every look.
 import "./frame.css";
 import "./globals.css";
+import { Analytics } from "@/components/site/Analytics";
 
 export const metadata = {
   title: "Shipsite Generated Site",
@@ -17,6 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <a className="ss-skip" href="#main">Skip to main content</a>
+      <Analytics />
       {children}
     </>
   );
