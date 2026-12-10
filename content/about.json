@@ -1,0 +1,24 @@
+{
+  "title": "About Audio Tools",
+  "description": "Audio Tools is an independent, owner-run site with a browser-based chord finder. How it works, what it does not do, and who runs it.",
+  "h1": "About Audio Tools",
+  "heroText": "Audio Tools is an independent site run by its owner. It exists for one job: turning the songs you want to play into chord charts you can practice from.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a result is made",
+      "body": "You give it an audio file. For the free version, the chord detection and everything after it (the timeline, transposition, looping, playback) runs in your own browser; your file never leaves your device. The paid cloud analysis is the exception: it sends the audio to the site's server so a stronger model can work on songs a browser cannot resolve, and returns a cleaner chart."
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "It does not transcribe lyrics, name songs from a recording, or convert videos. It does not store your audio in the free version, because the audio never leaves your device. It is not affiliated with any chord app, streaming service or sheet-music publisher named anywhere on the site."
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "One owner, no company page and no team behind a logo. Questions, a result that looks wrong, or a feature you miss: the contact page reaches the person who built it."
+    }
+  ]
+}

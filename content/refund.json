@@ -1,0 +1,58 @@
+{
+  "title": "Audio Tools – Refund Policy",
+  "description": "How cancellation and refunds work for Audio Tools plans, and how to ask for one.",
+  "h1": "Refund Policy",
+  "heroText": "Paid plans renew monthly or yearly and you can cancel at any time. Cancelling stops the next charge; your plan stays active until the end of the period you already paid for. If something went wrong with a charge, we want to fix it.",
+  "ctas": [
+    {
+      "label": "Ask for a refund",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Compare the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancel from your account or by writing through the contact page. Cancellation takes effect at the end of your current billing period: no further charge is made, and your cloud analyses keep working until that day. Charts you saved stay yours."
+    },
+    {
+      "id": "when-we-refund",
+      "title": "When we refund",
+      "body": "Ask through the contact form and tell us what went wrong. We refund when a charge was made in error, when a paid plan failed to deliver what it sells, or shortly after an accidental first purchase. Tell us the email on the account and the date of the charge so we can find it."
+    },
+    {
+      "id": "intro-offer",
+      "title": "First-month offer",
+      "body": "The first month for new customers is a discounted one-time price. It carries the same refund terms as any other charge: if the plan did not work for you, write to us."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I cancel?",
+      "answer": "From your account page, or through the contact form if you cannot sign in. Cancellation stops the next renewal; the plan runs to the end of the period you paid for."
+    },
+    {
+      "question": "Will I get the unused part of my month back?",
+      "answer": "Not automatically: a cancelled plan stays active to the end of the paid period. If a purchase was accidental or the service failed, ask through the contact form and we will review it."
+    },
+    {
+      "question": "What should I include in a refund request?",
+      "answer": "The email on your account and roughly when you were charged. That is enough for us to find the payment and answer."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Audio Tools"
+    }
+  }
+}

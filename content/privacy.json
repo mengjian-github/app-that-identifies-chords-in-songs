@@ -1,0 +1,29 @@
+{
+  "title": "Privacy Policy",
+  "description": "How Audio Tools handles your audio: free detection stays on your device and uploads nothing; paid cloud analysis sends the file to the site's server.",
+  "h1": "Privacy Policy",
+  "heroText": "This site is built so the default path collects as little as possible. Here is what happens to your data, path by path.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-lane",
+      "title": "The free tool",
+      "body": "Chord detection in the free version runs entirely in your browser. Your audio file is processed on your own device and is never uploaded to us or anyone else. We receive no copy, and there is no account to tie usage to."
+    },
+    {
+      "id": "cloud-lane",
+      "title": "The paid cloud analysis",
+      "body": "A cloud analysis cannot work without the audio, so using one sends your file to the site's server, where the stronger model runs. It is processed to produce your chart and is not used to train anything or shared with third parties beyond the processing needed to return your result."
+    },
+    {
+      "id": "contact-messages",
+      "title": "Contact messages",
+      "body": "Messages sent through the contact form are kept so the owner can read and answer them, and are not used for marketing. Ask through the same form and a message can be deleted."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Payments are handled by a third-party payment provider. The site never sees or stores your card details; it receives only the records it needs to know your plan is active and how many cloud analyses remain this month."
+    }
+  ]
+}

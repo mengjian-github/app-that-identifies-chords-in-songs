@@ -1,0 +1,37 @@
+{
+  "title": "Contact Audio Tools",
+  "description": "Write to Audio Tools about a wrong-looking result, a missing feature, a billing question or a privacy request. The message form reaches the owner directly.",
+  "h1": "Contact Audio Tools",
+  "heroText": "The message form below reaches the site's owner directly. Most messages get an answer within a few days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these. Include the details named in each so the answer can be useful on the first reply.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the song, what the chart showed, and what you expected to hear. The input and the expected result are what make a wrong chord fixable."
+        },
+        {
+          "title": "A missing feature or a song it cannot handle",
+          "body": "Say what you tried to do and what stopped you. Songs that resist detection even on the paid cloud analysis tell us where the tool is weak."
+        },
+        {
+          "title": "Billing or plan questions",
+          "body": "Include the email address you paid with so the purchase can be found. Renewals, cancellations and the first-month offer all count here."
+        },
+        {
+          "title": "Privacy or deletion requests",
+          "body": "Say what you want removed and the address or account it is tied to."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We cannot recover audio you never uploaded, because the free version never receives it. We cannot settle copyright questions about a song's material, and we cannot provide sheet music or lyrics, which the tool does not produce. Billing questions answered here do not replace the terms on [the refund page](/refund/)."
+    }
+  ]
+}

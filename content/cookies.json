@@ -1,0 +1,54 @@
+{
+  "title": "Audio Tools – Cookie Policy",
+  "description": "What Audio Tools stores in your browser, what stays on your device, and how to clear it.",
+  "h1": "Cookie Policy",
+  "heroText": "Audio Tools stores as little as a browser site can. The free tool keeps your work in your own browser and sends nothing anywhere; only a signed-in session needs a cookie.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    },
+    {
+      "label": "Contact us about your data",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What this site stores",
+      "body": "Two kinds of data touch your browser, and neither is an advertising tracker.",
+      "items": [
+        {
+          "title": "Local browser storage",
+          "body": "Your in-progress work, saved preferences, and unsaved chord charts stay in your browser's local storage on your device. Clearing your browser data removes them."
+        },
+        {
+          "title": "Session cookie",
+          "body": "When you sign in, one cookie keeps your session open so your saved charts and plan load. It is set only after you sign in and holds no marketing data."
+        }
+      ]
+    },
+    {
+      "id": "what-we-do-not-use",
+      "title": "What we do not use",
+      "body": "No advertising cookies, no cross-site trackers, no fingerprinting. We do not sell or share browsing behaviour. The audio you analyse in the free tool never reaches our servers, so there is nothing about it to track."
+    },
+    {
+      "id": "clearing",
+      "title": "Clearing what we stored",
+      "body": "Clear this site's data in your browser settings to remove local storage and the session cookie together. Signing out removes the session cookie on its own. For a copy or deletion of your account data, write through the contact page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Audio Tools"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Audio Tools – Your Charts and Plan",
+  "description": "Sign in to see the chord charts you saved, your plan, and how many cloud analyses you have left this month.",
+  "h1": "Your Charts and Plan",
+  "heroText": "This page holds everything tied to your account: the chord charts you saved, the plan you are on, and the cloud analyses you have left this month. The free tool itself needs no account and runs in your browser on your own device.",
+  "ctas": [
+    {
+      "label": "Sign in to see your charts",
+      "href": "/account/",
+      "primary": true,
+      "action": "google_login"
+    },
+    {
+      "label": "Browse the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "saved-charts",
+      "title": "Your saved chord charts",
+      "body": "Every chart you save keeps the song's full chord timeline, your edits to individual chords, the key you transposed to, and the capo position you set. Open a saved chart and it plays again with section loop and speed control, exactly as you left it."
+    },
+    {
+      "id": "reading-a-chart",
+      "title": "How to read a saved chart",
+      "body": "A chart shows each chord at its moment in the song, with per-chord confidence so you can see where the detection was sure and where to check by ear. Chords you corrected yourself are marked as yours and are never overwritten.",
+      "items": [
+        {
+          "title": "Chord cells",
+          "body": "One cell per chord change, in order, synced to the audio."
+        },
+        {
+          "title": "Confidence",
+          "body": "A per-chord confidence marker flags the spots worth a second listen."
+        },
+        {
+          "title": "Your edits",
+          "body": "Chords you changed keep your value and stay marked as edited."
+        }
+      ]
+    },
+    {
+      "id": "plan-and-usage",
+      "title": "Plan and usage",
+      "body": "The free plan has no cloud analyses: it runs the tool on your device with no sign-in and no monthly count. Paid plans add cloud analysis for songs your device cannot handle cleanly. This month's remaining analyses are shown here once you sign in."
+    },
+    {
+      "id": "billing-on-your-account",
+      "title": "Billing",
+      "body": "Your plan's name, its renewal date, and its monthly cloud analysis allowance appear in your account after sign-in. Full prices and plan details live on the pricing page. To change or cancel your plan, use the cancel link in your account or write to us through the contact page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to use the tool?",
+      "answer": "No. The chord finder works on the first screen with no sign-in: your file is analysed on your own device and nothing is uploaded. An account only holds your saved chord charts and your paid plan."
+    },
+    {
+      "question": "What happens to my saved charts if I cancel my plan?",
+      "answer": "Charts you already saved stay in your account and keep playing with loop and speed control. Cancelling stops future cloud analyses at the end of the paid period; it does not delete your charts."
+    },
+    {
+      "question": "Where do I see how many cloud analyses I have left?",
+      "answer": "On this page, right after you sign in. The count resets at the start of each monthly billing period."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Your Charts and Plan",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Audio Tools"
+    }
+  }
+}

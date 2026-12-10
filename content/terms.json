@@ -1,0 +1,59 @@
+{
+  "title": "Audio Tools – Terms of Use",
+  "description": "The terms that govern your use of Audio Tools, the free on-device chord finder and its paid cloud analysis plans.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover the free chord recognition app that runs in your browser and the paid cloud analysis plans sold on Audio Tools. By using the site, you accept them.",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    },
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-service-is",
+      "title": "What this service is",
+      "body": "Audio Tools detects the chords in a song you provide and returns a chord timeline synced to the audio. The free tool runs entirely in your own browser and your file never leaves your device. Cloud analysis, sold on the paid plans, sends your file to our server for a stronger result."
+    },
+    {
+      "id": "your-content",
+      "title": "Your songs and your charts",
+      "body": "You keep all rights to the audio you load and the chord charts you save or edit. You confirm you have the right to use any file you give the tool. We claim no ownership of your uploads, your edits, or the charts your account stores, and we use your files only to produce the result you asked for."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Do not use Audio Tools to process audio you have no right to use, to attack the site, or to resell access to the paid plans. We may suspend an account that breaks these rules."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "Chord detection is an automated estimate, not a transcription by a musician. Results can be wrong, especially on dense or unusual recordings. The service is provided as is, without any guarantee of accuracy or availability."
+    },
+    {
+      "id": "liability",
+      "title": "Limits of liability",
+      "body": "To the extent the law allows, Audio Tools is not liable for indirect or consequential loss arising from your use of the site, including decisions you make based on a detected chord chart."
+    },
+    {
+      "id": "changes-and-termination",
+      "title": "Changes and termination",
+      "body": "We may update these terms as the service changes; the current version always lives on this page. You can stop using the site at any time, and you can cancel a paid plan whenever you like. Questions about these terms go through the contact page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Audio Tools"
+    }
+  }
+}

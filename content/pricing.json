@@ -1,0 +1,174 @@
+{
+  "title": "Pricing – Free Chord Finder, Paid Cloud Analysis",
+  "description": "Free chord detection on your own device, no sign-up. Paid plans add cloud analysis: Pro at $6.99/mo for 50 analyses, Studio at $16.99/mo for 100.",
+  "h1": "Audio Tools pricing",
+  "heroText": "The chord finder is free and stays free: it runs on your device with no sign-up and no count. The paid plans exist for one thing, a stronger cloud analysis for songs your device cannot resolve cleanly. Pick the plan that matches how often you need it.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/song-chord-finder/",
+      "primary": false
+    },
+    {
+      "label": "Get Pro – $2.99 first month",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Every plan includes the full free tool: detection, the editable chord timeline, transposition with capo display, section loop and speed control. The plans add cloud analysis of your song on the site's server, for the recordings a browser cannot resolve.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. The whole tool on your own device, no sign-in, no daily limit. No cloud analyses included."
+        },
+        {
+          "title": "Pro",
+          "body": "$2.99 for your first month, then $6.99/month. First month for new customers, one time only. 50 cloud analyses a month."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$5.83/month, billed $69.99 yearly. Save 17% against monthly. 50 cloud analyses a month."
+        },
+        {
+          "title": "Studio",
+          "body": "$16.99/month. 100 cloud analyses a month."
+        },
+        {
+          "title": "Studio yearly",
+          "body": "$12.50/month, billed $150 yearly. Save 26% against monthly. 100 cloud analyses a month."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Three differences decide which plan fits: what you pay, how many cloud analyses it buys, and the yearly option.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$6.99/mo ($2.99 first month)"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "price-row",
+            "observedAt": "2026-12-10",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Cloud analyses per month",
+              "None",
+              "50"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "quota-row",
+            "observedAt": "2026-12-10",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Yearly option",
+              "–",
+              "$69.99/year (save 17%)"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "yearly-row",
+            "observedAt": "2026-12-10",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Answers to the questions buyers ask before checkout: how the allowance is counted, what happens when it runs out, and how cancelling works."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What counts as one cloud analysis?",
+      "answer": "One song sent to the server and returned as a chart. A free on-device detection uses none of your allowance, so you can work through your library locally without touching the plan's monthly count."
+    },
+    {
+      "question": "What happens when my monthly cloud analyses run out?",
+      "answer": "The tool tells you plainly that this month's allowance is used. You can keep detecting on your device for free, wait for the allowance to reset at the start of your billing month, or move to a plan with more analyses."
+    },
+    {
+      "question": "How does the first-month offer work?",
+      "answer": "New Pro customers pay $2.99 for their first month, then $6.99/month from the second month on. It is a one-time offer per new customer, and the regular price is shown beside it before you check out."
+    },
+    {
+      "question": "Can I cancel anytime?",
+      "answer": "Yes. Cancelling stops the next renewal, and your plan stays active until the end of the period you have already paid for. Unused cloud analyses do not carry over past that point."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "The refund terms are on the refund page linked in the footer. If a paid cloud analysis fails to deliver a usable chart on your song, contact us through the contact page and we will make it right."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Audio Tools Pro",
+        "description": "Cloud chord analysis plan: 50 analyses a month.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Audio Tools"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "6.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "69.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "16.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "150",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    ]
+  }
+}

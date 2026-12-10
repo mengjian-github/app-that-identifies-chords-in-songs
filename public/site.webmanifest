@@ -1,0 +1,16 @@
+{
+  "name": "Audio Tools",
+  "short_name": "Audio Tools",
+  "description": "Identify the chords of any song free, right in your browser. Upload a song to get a chord timeline synced to playback — fix chords, transpose, loop, practice.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#2a1812",
+  "theme_color": "#2a1812",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

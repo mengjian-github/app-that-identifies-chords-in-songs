@@ -1,0 +1,209 @@
+{
+  "title": "Audio Tools – App That Identifies Chords in Songs",
+  "description": "Audio Tools listens to your song file and returns a chord timeline synced to the audio — editable, transposable to any key, loopable per section. Free, no sign-up.",
+  "h1": "App that identifies chords in songs",
+  "heroText": "Pick a song file from your device and get its chords back on a timeline that plays along with the music — edit any chord, transpose to a key you can actually play, and loop the section you're practising. Audio Tools is the app that identifies chords in songs, free and without an account, right in your browser.",
+  "ctas": [
+    {
+      "label": "Identify chords in a song",
+      "href": "/song-chord-finder/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "promise",
+      "title": "Why do it here",
+      "body": "Everything the core job needs is free, with no paywall sitting between you and the result. Upload, detection, the synced timeline, editing, transpose, capo, loop and speed control all run with no sign-up and no monthly count — the paid plan only adds a stronger cloud analysis for songs your device struggles with.",
+      "items": [
+        {
+          "title": "Free where others charge",
+          "body": "GigaChords limits its free plan to three analyses a month ([GigaChords pricing](https://gigachords.com/pricing), read 2 Dec 2026), and Chordify puts the basics behind premium plans ([Chordify Premium](https://chordify.net/premium), read 2 Dec 2026). Here the free device tool has no cap and no watermark."
+        },
+        {
+          "title": "Runs on your device",
+          "body": "The free analysis is computed in your browser, using the audio analysis tools built into every modern browser (documented in the [web platform's own reference guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)). Your file never leaves your device unless you choose a paid cloud analysis."
+        },
+        {
+          "title": "Honest about what it hears",
+          "body": "Chords in real songs are mostly triads and their extensions ([Wikipedia: Chord (music)](https://en.wikipedia.org/wiki/Chord_(music))), but production can blur them. Every chord carries a confidence mark, and any chord you disagree with is one tap away from corrected."
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "title": "What you get from one song file",
+      "body": "One upload covers the whole arc: hear what the song plays, reshape it to your hands, then drill the hard part. Each piece below is part of the free result.",
+      "items": [
+        {
+          "title": "A chord timeline synced to playback",
+          "body": "The chord detector works through the song from first beat to last and lays every change on a timeline that follows the audio as it plays — so you always know exactly which chord lands where."
+        },
+        {
+          "title": "Transpose chords to any key",
+          "body": "Move the whole chart up or down to any key, with capo positions shown alongside, so a song written in an unfriendly key still lands on shapes you can play tonight."
+        },
+        {
+          "title": "Section loop and speed control",
+          "body": "Loop just the chorus or the turnaround until it sticks, and slow down audio without shifting its pitch — learn it at practice tempo, then bring it back to full speed."
+        },
+        {
+          "title": "Editable, per-chord",
+          "body": "Detection is a starting point, not a verdict. Tap any chord to correct it — a sus instead of a major, an early change — and the corrected chart is what plays back."
+        },
+        {
+          "title": "Cloud analysis for dense mixes",
+          "body": "Heavy production can blur the harmony enough that on-device detection hesitates. The paid plan sends a song through a stronger cloud analysis for a cleaner pass — details on [pricing](/pricing/)."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Choose your file",
+          "body": "Pick the song from your device. Nothing uploads, and there is no account to create first."
+        },
+        {
+          "title": "Review the timeline",
+          "body": "Play it back and follow the chords as they change. Where the confidence mark is low, listen once and fix the chord if it needs it."
+        },
+        {
+          "title": "Make it playable",
+          "body": "Transpose to your key, set a capo if that suits your instrument, then loop and slow the section you're learning."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions before your first upload",
+      "body": "The things people ask before they hand over a song."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can it get chords from a YouTube video?",
+      "answer": "People search for a youtube chord finder, but Audio Tools doesn't take video links — pulling audio off a streaming platform isn't something it does. If the song is on your device as an audio file, or you can export the track you own, upload that and you'll have the same chart in under a minute."
+    },
+    {
+      "question": "Does it work on a phone or tablet?",
+      "answer": "Yes. The whole analysis runs in the browser on the device you're holding, so a recent phone or tablet handles it the same way a laptop does. Longer or busier songs take a little more time on older hardware, but nothing is installed and nothing is sent anywhere."
+    },
+    {
+      "question": "How accurate is the detection?",
+      "answer": "Chord accuracy is strongest on songs with clear harmony — acoustic guitar, piano, most pop and folk arrangements. Dense production, heavy distortion or fast jazz changes can blur it. That's why every chord carries a confidence mark: you can see where to trust the chart and where to give it one listen."
+    },
+    {
+      "question": "What does the paid plan add?",
+      "answer": "One thing: a stronger cloud analysis for songs your device struggles with, sold as a monthly allowance of analyses on Pro, from $6.99 a month. The free tool keeps doing what it does now — detection on your device, with no cap on that — and stays unwatermarked, no sign-up. The full breakdown lives on [pricing](/pricing/)."
+    },
+    {
+      "question": "What happens to the file I upload?",
+      "answer": "On the free path, nothing: the analysis is computed on your device and the file is never uploaded. Only a paid cloud analysis sends your song anywhere — to this site's server for processing, for that one request."
+    },
+    {
+      "question": "Can I keep the charts I've corrected?",
+      "answer": "Yes. Sign in and your corrected charts are saved to your account so they're still there next practice session, alongside your plan if you have one. Your library lives at [your account page](/account/); the sign-in itself is in the header."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Audio Tools",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audio Tools",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "url": "https://site.example/",
+        "description": "Browser app that identifies chords in songs and returns a synced, editable, transposable chord timeline with section loop and speed control.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Chord detection, editing, transpose, capo, loop and speed control, computed in the browser with no cap."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "6.99",
+            "priceCurrency": "USD",
+            "description": "50 cloud analyses a month for dense mixes."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can it get chords from a YouTube video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Audio Tools doesn't take video links. If the song is on your device as an audio file, or you can export the track you own, upload that and you'll have the chart in under a minute."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work on a phone or tablet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The whole analysis runs in the browser on the device you're holding; nothing is installed and nothing is sent anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the detection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Strongest on songs with clear harmony; dense production can blur it. Every chord carries a confidence mark so you know where to listen once."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the paid plan add?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A stronger cloud analysis for difficult songs, as a monthly allowance on Pro from $6.99 a month. The free tool keeps working on your device, no sign-up and unwatermarked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to the file I upload?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the free path, nothing: the analysis is computed on your device. Only a paid cloud analysis sends your song to the site's server, for that one request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I keep the charts I've corrected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Sign in and your corrected charts are saved to your account for your next practice session."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Audio Tools",
+            "item": "https://site.example/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "title": "Song Chord Finder – Identify Chords of Any Song Free",
+  "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
+  "h1": "Song chord finder",
+  "heroText": "Upload a song and get its chords, note by note, as a timeline that follows the music. This song chord finder runs on your own device: the file never leaves your browser, there is no sign-up, and no daily limit. Once the chords are mapped you can transpose them to any key with a capo display, loop a section to practice it, and slow the audio down without changing the pitch. For a recording your device cannot crack cleanly, [the paid plans](/pricing/) add a stronger cloud analysis.",
+  "ctas": [
+    {
+      "label": "Find my song's chords",
+      "href": "/song-chord-finder/",
+      "primary": true
+    },
+    {
+      "label": "See the paid plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool-support",
+      "title": "What you get from a search",
+      "body": "The result is a chord chart laid out on a timeline, in sync with the audio. Each chord sits where it is played, so you can follow the song as it runs and see the change coming. Play the track back with the chords above it, and jump straight to the chorus or the bridge.",
+      "items": [
+        {
+          "title": "Free chord detector, no account",
+          "body": "The detection runs on your device, so a free chord detector here means no sign-up form, no credit card and no counter ticking down while you work. The [home page](/) shows the same tool with everything it offers."
+        },
+        {
+          "title": "Chord accuracy you can check by ear",
+          "body": "Because the chords sit on the timeline, checking chord accuracy takes seconds: play the four bars around a change and listen. Where your ear disagrees, edit the chord and move on."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Add your audio file",
+          "body": "Pick an MP3, WAV, M4A or FLAC from your device. The song chord finder reads it locally and starts mapping the chord changes."
+        },
+        {
+          "title": "Read the chord timeline",
+          "body": "Every chord appears at the moment it is played, grouped into sections as the song moves between verse, chorus and bridge. Tap any chord to hear that exact spot."
+        },
+        {
+          "title": "Transpose and put on a capo",
+          "body": "Shift the whole chart to any key in one move. The capo display shows where to clamp so the shapes you already know still work."
+        },
+        {
+          "title": "Loop and slow it down",
+          "body": "Mark a section and loop it while you play along. Slow down audio to half speed to catch a fast change; the pitch stays where it was, so the chords you hear are the chords you read."
+        },
+        {
+          "title": "Fix a chord by hand",
+          "body": "Detection is a strong first pass, not a final verdict. Any chord you disagree with is editable in place, so the chart you keep is the chart you trust."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Where detection struggles",
+      "body": "On-device detection is fast and private, and it has honest limits. Knowing them saves you a frustrating session.",
+      "items": [
+        {
+          "title": "Dense, loud mixes",
+          "body": "When guitars, keys and a heavy bass all play at once, the chords sit behind the wall of sound. Charts of dense mixes come back with more wrong guesses than sparse ones."
+        },
+        {
+          "title": "Very live recordings",
+          "body": "Audience noise, talking and out-of-tune live playing all muddy the harmonic signal. Studio takes read far cleaner than bootlegs."
+        },
+        {
+          "title": "Long files on older devices",
+          "body": "The work happens on your device, so a ten-minute track on an old phone takes longer than on a recent laptop. It still finishes; it just asks for patience."
+        },
+        {
+          "title": "When your device is outmatched",
+          "body": "For a song the local pass cannot resolve, the paid cloud analysis sends the audio to a stronger model on the site's server and returns a cleaner chart. It is sold on the [pricing page](/pricing/); no cloud analysis is free."
+        }
+      ]
+    },
+    {
+      "id": "why-local",
+      "title": "Why it runs on your device",
+      "body": "A chord detector only needs the audio, not your account. Running the analysis where the file already is keeps the free version free of accounts, and it is why there is no queue: your browser is the worker. Paid cloud analysis is the one case where a file travels, and that is stated before you buy, not after."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this song chord finder really free?",
+      "answer": "Yes. Chord detection, the editable timeline, transposition, the section loop and the speed control all run on your own device with no sign-up and no usage count. Only the cloud analysis, for songs your device cannot resolve cleanly, is part of the paid plans."
+    },
+    {
+      "question": "Which file formats can I upload?",
+      "answer": "Common audio files work: MP3, WAV, M4A and FLAC. The file is read in your browser for the free detection and is never uploaded anywhere. Video files are not supported; extract the audio track first."
+    },
+    {
+      "question": "Can it detect the key of the song?",
+      "answer": "It maps the chords, and the transposition control shifts them to any key you choose with a capo position shown alongside. The chart is built from the detected chords, so the key it shows is the key the chords spell out."
+    },
+    {
+      "question": "What if a chord in the chart is wrong?",
+      "answer": "Edit it. Every chord in the timeline is editable, so one misheard passing chord does not spoil the chart. If a whole song comes back tangled, that is the case the paid cloud analysis is for."
+    },
+    {
+      "question": "Do I need to install anything?",
+      "answer": "No. It runs in a recent desktop or mobile browser. There is no app to download and nothing to install, and your saved charts stay tied to the browser you worked in."
+    },
+    {
+      "question": "Something looks broken or a chord is badly wrong. Who do I tell?",
+      "answer": "Use the message form on the [contact page](/contact/) and name the song, what the chart showed and what you expected. A report with the input and the expected result is one that can actually be fixed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audio Tools Song Chord Finder",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "description": "Identifies the chords of an uploaded song and returns an editable chord timeline with transposition, capo display, section loop and speed control. Free detection runs in the browser; paid plans add cloud analysis.",
+        "url": "https://site.example/song-chord-finder/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this song chord finder really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Chord detection, the editable timeline, transposition, the section loop and the speed control all run on your own device with no sign-up and no usage count. Only the cloud analysis is part of the paid plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which file formats can I upload?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common audio files work: MP3, WAV, M4A and FLAC. The file is read in your browser and is never uploaded anywhere. Video files are not supported."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if a chord in the chart is wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Edit it. Every chord in the timeline is editable, so one misheard passing chord does not spoil the chart."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It runs in a recent desktop or mobile browser. There is no app to download and nothing to install."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
