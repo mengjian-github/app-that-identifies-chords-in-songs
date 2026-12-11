@@ -117,7 +117,7 @@ header nav, header ul { min-width: 0; }
 .ss-drawer, [class*="drawer"] { width: min(320px, calc(100vw - 24px)); max-width: calc(100vw - 24px); }
 .ss-header-drawer a { white-space: normal; overflow-wrap: anywhere; }
 header :where(svg) { inline-size: 24px; max-inline-size: 24px; block-size: 24px; flex: none; }
-:root { --on-accent: #241c07; }
+:root { --on-accent: #241c07; --radius-control: 10px; }
 
 /* ————— Pricing ————— */
 .ss-plan-grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); align-items: stretch; }

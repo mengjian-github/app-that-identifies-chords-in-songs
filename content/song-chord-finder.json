@@ -67,10 +67,6 @@
         {
           "title": "The key, found and shown",
           "body": "Alongside the chart the finder reports the key it heard — A minor, E major and the rest — together with how many chords it mapped and its overall confidence. Change the key with the transpose control and the key line follows."
-        },
-        {
-          "title": "Chord accuracy you can check by ear",
-          "body": "Because the chords sit on the timeline, checking chord accuracy takes seconds: press the four bars around a change and listen. Where your ear disagrees, double-click the chord and type the correction."
         }
       ],
       "steps": [

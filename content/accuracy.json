@@ -3,6 +3,7 @@
   "description": "How accurate AI chord detection really is: how detectors are measured, what affects results, and how to get the most accurate chords from any song.",
   "h1": "How accurate are AI chord detectors?",
   "heroText": "Chord detection accuracy means how many of a song's chords a detector names correctly — and whether the whole chart holds together. Here is how accuracy is measured, what this tool measures on its own benchmark, and how to get the cleanest possible chart from any song.",
+  "lastCheckedAt": "2026-12-10",
   "ctas": [
     {
       "label": "Run a song free",

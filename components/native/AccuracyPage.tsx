@@ -58,6 +58,11 @@ export default function AccuracyPage() {
           line="Run a song through the detector and judge the chart against your ears — free, in the browser, nothing uploaded."
           action={<a className="ss-button" href="/song-chord-finder/">Detect the chords in your song</a>}
         />
+        {content.lastCheckedAt ? (
+          <p className="ss-updated">
+            Last updated: <time dateTime={content.lastCheckedAt}>{content.lastCheckedAt}</time>
+          </p>
+        ) : null}
       </main>
       <SiteFooter />
     </>
