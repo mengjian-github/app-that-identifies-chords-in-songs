@@ -168,7 +168,7 @@ th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--lin
 .ss-button:active { background: color-mix(in srgb, var(--accent) 76%, black); }
 .ss-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ss-button[aria-disabled="true"] { filter: saturate(0.55) opacity(0.6); cursor: not-allowed; }
-.ss-button-secondary { background: transparent; color: var(--accent); }
+.ss-body a.ss-button-secondary, .ss-section a.ss-button-secondary, .ss-legal a.ss-button-secondary, .ss-cards a.ss-button-secondary { background: transparent; color: var(--accent); text-decoration: none; }
 .ss-button-secondary:hover { background: var(--surface-alt); }
 .ss-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--space-section, 32px); }
 
