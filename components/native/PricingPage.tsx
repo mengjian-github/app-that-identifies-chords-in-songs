@@ -1,6 +1,7 @@
 import { Section, Points, Closing } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { Rich, Paragraphs } from "@/components/native/prose";
+import { TrustProof } from "@/components/native/TrustProof";
 import pricingContent from "@/content/pricing.json";
 import type { PageContent } from "@/lib/content";
 
@@ -55,6 +56,7 @@ export default function PricingPage() {
             {section.items?.length ? (
               <p className="ss-plan-soon">Paid plans — coming soon. The free tool needs no plan.</p>
             ) : null}
+            {section.items?.length ? <TrustProof /> : null}
             {section.table ? (
               <div className="ss-table-wrap">
                 <table className="ss-table">

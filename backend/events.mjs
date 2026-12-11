@@ -33,3 +33,24 @@ export async function eventsRoute(request, env, json) {
     .bind(eventId(), sid, name, path, JSON.stringify(props)).run();
   return json({ ok: true });
 }
+
+// GET /api/_site/stats — the site's real last-7-day counts, read straight from
+// shipsite_events: nothing invented, probe-marked rows (QA and repair probes)
+// excluded, and the real numbers shown even when they are 0.
+const PROBE = `(props IS NULL OR props NOT LIKE '%"probe":1%')`;
+
+export async function statsRoute(env, json) {
+  const row = await env.DB.prepare(
+    `SELECT
+       (SELECT COUNT(*) FROM shipsite_events WHERE name='page_view'
+          AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS visits,
+       (SELECT COUNT(*) FROM shipsite_events WHERE name='task_complete'
+          AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS results`
+  ).first();
+  return json({
+    days: 7,
+    visits: Number(row?.visits ?? 0),
+    results: Number(row?.results ?? 0),
+    generatedAt: new Date().toISOString(),
+  });
+}

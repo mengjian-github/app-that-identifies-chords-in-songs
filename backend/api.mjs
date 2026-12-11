@@ -2,7 +2,7 @@
 // worker.mjs calls handleApi(request, env) before the assets layer; a null
 // return falls through to the pages.
 import { contactRoute } from "./contact.mjs";
-import { eventsRoute } from "./events.mjs";
+import { eventsRoute, statsRoute } from "./events.mjs";
 import { payRoutes } from "./pay.mjs";
 import { authRoutes } from "./auth.mjs";
 import { appRoutes } from "./app.mjs";
@@ -38,6 +38,7 @@ export async function handleApi(request, env) {
     }
     if (path === "/api/_site/contact" && method === "POST") return await contactRoute(request, env, json);
     if (path === "/api/_site/events") return await eventsRoute(request, env, json);
+    if (path === "/api/_site/stats") return await statsRoute(env, json);
     if (path === "/api/analyze" && method === "POST") return await appRoutes.analyze(request, env, json);
     if (path.startsWith("/api/analyze/") && method === "GET") return await appRoutes.analyzeStatus(request, env, url, json);
     if (path === "/api/export" && method === "POST") return await appRoutes.export(request, env, json);
