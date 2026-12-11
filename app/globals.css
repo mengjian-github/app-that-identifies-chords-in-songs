@@ -84,8 +84,12 @@
 .ss-hint { color: var(--text-quiet); font-size: 0.9rem; margin: 0; max-width: 34ch; }
 
 /* Skip link: the first focusable element on every page, visible on focus. */
-.ss-skip { position: absolute; left: -9999px; top: 0; z-index: 100; }
-.ss-skip:focus { left: 1rem; top: 1rem; background: var(--bg, #fff); color: var(--text, #111); padding: 0.5rem 1rem; }
+.ss-skip { position: absolute; left: 0.5rem; top: -3.5rem; z-index: 100; padding: 0.5rem 1rem; background: var(--bg, #fff); color: var(--text, #111); }
+.ss-skip:focus { top: 0.5rem; }
+
+/* One alignment for the whole tool, per the reading-rhythm rule. */
+.ss-tool { text-align: center; }
+.ss-tool .chord-drop-title, .ss-tool .chord-drop-hint { margin-inline: auto; }
 
 .ss-updated { color: var(--text-quiet); font-size: 0.9rem; text-align: center; margin: 0 0 2.5rem; }
 .ss-error { background: var(--bad-soft, #3a1a12); border: 1.5px solid var(--bad, #d96a4a); border-radius: var(--radius-small); padding: 12px 14px; }

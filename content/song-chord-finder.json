@@ -1,8 +1,9 @@
 {
   "title": "Song Chord Finder – Identify Chords of Any Song Free",
+  "lastCheckedAt": "2026-12-10",
   "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
   "h1": "Song chord finder",
-  "heroText": "Upload a song and get its chords, note by note, as a timeline that follows the music. This song chord finder runs on your own device: the file never leaves your browser, there is no sign-up, and no daily limit. Once the chords are mapped you can transpose them to any key with a capo display, loop a section to practice it, and slow the audio down without changing the pitch. For a recording your device cannot crack cleanly, [the paid plans](/pricing/) add a stronger cloud analysis.",
+  "heroText": "Upload a song and get its chords on a timeline that follows the music. This song chord finder runs on your own device — no sign-up, no daily limit. Transpose, capo, loop and slow-down tools come with the chart.",
   "ctas": [
     {
       "label": "Find my song's chords",

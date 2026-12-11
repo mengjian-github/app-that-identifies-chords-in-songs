@@ -4,10 +4,11 @@
 // the chart plays back under the visitor's control. All words come from
 // lib/ui-strings.ts; all DSP comes from lib/chords.ts.
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Dropzone, Field, Fields, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import { capoFor, detectChords, noteName, transposeChord, type DetectionResult } from "@/lib/chords";
+import { track } from "@/lib/shipsite-events";
 
 type Phase = "idle" | "working" | "success" | "error";
 type ErrKind = "unsupported" | "decode" | "too_large";
@@ -143,6 +144,16 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
   const ready = phase === "success" && result;
   const dur = result?.duration ?? 0;
   const labels = ready ? transposeChord(result.segments, transpose) : [];
+
+  const chartName = `chords-${(fileName || "song").replace(/[^\w.-]+/g, "-").slice(0, 60)}.txt`;
+  const chartUrl = useMemo(() => {
+    if (!ready || !result) return "";
+    const lines = [`Chord chart: ${fileName || "song"}`, `Key: ${noteName(result.keyRoot + transpose)} ${result.keyMode}`, ""];
+    result.segments.forEach((seg, i) => {
+      lines.push(`${fmtTime(seg.start)}–${fmtTime(seg.end)}  ${edits[i] ?? labels[i]}`);
+    });
+    return URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/plain" }));
+  }, [ready, result, fileName, transpose, edits, labels]);
 
   return (
     <section
@@ -332,6 +343,9 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
             </div>
 
             <p className="chord-quiet">
+              <a className="ss-secondary" data-shipsite-export download={chartName} href={chartUrl} onClick={() => track("export", { format: "txt" })}>
+                {t.resultDownloadChart}
+              </a>{" "}
               <button type="button" className="ss-link" onClick={() => { setPhase("idle"); setResult(null); setFileName(""); setTime(0); setPlaying(false); setStatus(""); fileRef.current?.click(); }}>
                 {t.toolDetectReplace}
               </button>

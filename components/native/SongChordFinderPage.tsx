@@ -24,6 +24,11 @@ export default function SongChordFinderPage() {
         >
           <ChordDetectorTool t={t} id="chord-tool" />
         </HeroTool>
+        {content.lastCheckedAt ? (
+          <p className="ss-updated">
+            Last updated: <time dateTime={content.lastCheckedAt}>{content.lastCheckedAt}</time>
+          </p>
+        ) : null}
         {content.sections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title}>
             {section.body ? <p className="lead"><Rich text={section.body} /></p> : null}

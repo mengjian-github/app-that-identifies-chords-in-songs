@@ -13,7 +13,7 @@
 /** Every string the site's code uses, in the primary language. */
 const primary = {
   toolDropTitle: "Drop a song here",
-  toolDropHint: "MP3, WAV, M4A or FLAC — picked from your device, never uploaded",
+  toolDropHint: "MP3, WAV, M4A or FLAC — stays on your device",
   toolChooseFile: "Choose a song file",
   toolChooseOther: "Choose a different song",
   toolTrySample: "Try a sample song",
@@ -25,7 +25,7 @@ const primary = {
   toolStageListen: "Listening for chord changes",
   toolStageMatch: "Matching chords",
   toolStageKey: "Finding the key",
-  toolStatusEmpty: "Nothing analysed yet. Your file stays on your device.",
+  toolStatusEmpty: "Nothing analysed yet.",
   toolStatusSample: "Sample loaded — Scott Joplin’s “The Entertainer”, analysed on your device.",
   toolSampleCredit: "Sample: “The Entertainer” (1902 piano roll) by Scott Joplin",
   toolSampleCreditSource: "public-domain recording via Wikimedia Commons",
@@ -52,6 +52,7 @@ const primary = {
   resultLoopClear: "Clear loop",
   resultSpeedLabel: "Speed",
   resultReset: "Start over with a new song",
+  resultDownloadChart: "Download chart (.txt)",
   paywallLine: "Dense mix? Pro adds a stronger cloud analysis — 50 songs a month from $6.99.",
   paywallCta: "See Pro",
   headerSkip: "Skip to the chord tool",
