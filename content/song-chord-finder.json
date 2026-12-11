@@ -1,9 +1,9 @@
 {
   "title": "Song Chord Finder – Identify Chords of Any Song Free",
   "lastCheckedAt": "2026-12-10",
-  "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
+  "description": "A free chord detector and song chord finder from audio that runs in your browser. Find chords of a song, get a timeline you can transpose, loop and slow down. Nothing is uploaded.",
   "h1": "Song chord finder",
-  "heroText": "Upload a song and get its chords on a timeline that follows the music. This song chord finder runs on your own device — no sign-up, no daily limit. Transpose, capo, loop and slow-down tools come with the chart.",
+  "heroText": "Upload a song and get its chords on a timeline that follows the music. This free chord detector runs on your own device — no sign-up, no daily limit. Transpose, capo, loop and slow-down tools come with the chart.",
   "ctas": [
     {
       "label": "Find my song's chords",
@@ -17,6 +17,44 @@
     }
   ],
   "sections": [
+    {
+      "id": "three-steps",
+      "title": "Three steps to a chart: pick a file, detect, play along",
+      "body": "You find chords of a song in three moves: this chord finder from audio takes your file, maps the changes onto a timeline, and hands you a chart you can play against from the first pass.",
+      "items": [
+        {
+          "title": "Step 1 — Pick the file",
+          "body": "Choose an MP3, WAV, M4A or FLAC from your device, up to 150 MB. Nothing uploads: the file is read where it already is, and the finder starts mapping the chord changes immediately."
+        },
+        {
+          "title": "Step 2 — Detect the chords",
+          "body": "Press Detect. A progress bar names each stage — listening, matching chords, finding the key — so you always know where the analysis is and when it will finish."
+        },
+        {
+          "title": "Step 3 — Play along with the chart",
+          "body": "The chord timeline sits above playback: each chord lights up as the song reaches it, and pressing any chord jumps the audio to that exact bar. Play the track back with the chords above it and follow the changes as they come."
+        }
+      ]
+    },
+    {
+      "id": "what-it-hears",
+      "title": "What it hears: confidence and per-chord fixes",
+      "body": "The chord detector reports how sure it is. The result names the key it heard — A minor, E major and the rest — counts the chords it mapped and shows an overall confidence number, so you know how much to trust the chart before you play a note.",
+      "items": [
+        {
+          "title": "A confidence number on the whole chart",
+          "body": "Every segment carries its own confidence, and the chart shows the average. A sparse guitar record reads high; a dense wall-of-sound mix reads lower — and the number says so plainly instead of hiding it."
+        },
+        {
+          "title": "Chord accuracy you can check by ear",
+          "body": "Because the chords sit on the timeline, checking chord accuracy takes seconds: press the four bars around a change and listen. Where your ear disagrees, double-click the chord and type the correction — Enter saves it, Escape backs out."
+        },
+        {
+          "title": "Fix one chord without redoing the song",
+          "body": "Detection is a strong first pass, not a final verdict. A corrected chord stays in the chart you keep and export, so the chart you hand to your band is the chart you trust."
+        }
+      ]
+    },
     {
       "id": "tool-support",
       "title": "What you get from a search",
@@ -82,9 +120,38 @@
       ]
     },
     {
+      "id": "practice-tools",
+      "title": "Transpose, capo, loop and slow practice",
+      "body": "The chart is not a picture to stare at — every practice control sits beside the timeline it changes.",
+      "items": [
+        {
+          "title": "Transpose and put on a capo",
+          "body": "Shift the whole chart a semitone at a time with the transpose control. The capo readout updates alongside, so you can clamp at the fret that keeps the shapes you already know."
+        },
+        {
+          "title": "Loop the hard part",
+          "body": "Set a loop start and a loop end on the chart and playback repeats just that section while you play along — no scrubbing back by hand."
+        },
+        {
+          "title": "Slow it down without losing pitch",
+          "body": "The speed control drops playback with the pitch kept, so the chords you hear are the chords you read while you learn a fast change."
+        }
+      ]
+    },
+    {
       "id": "why-local",
       "title": "Why it runs on your device",
       "body": "A chord detector only needs the audio, not your account. Running the analysis where the file already is keeps the free version free of accounts, and it is why there is no queue: your browser is the worker. Paid cloud analysis is the one case where a file travels, and that is stated before you buy, not after."
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud analysis for the songs your device cannot resolve",
+      "body": "On-device detection is fast and private, and it has honest limits. A dense mix, a noisy live bootleg, or a ten-minute track on an old phone can outmatch a browser. For those, the paid plans add cloud analysis: the audio is sent to a stronger model on the site's server and a cleaner chart comes back. That is the one case where a file travels, and it is stated before you buy on the [pricing page](/pricing/) — free detection stays free and device-side, with no cap."
+    },
+    {
+      "id": "accuracy",
+      "title": "How to read the accuracy of a chart",
+      "body": "No chord finder from audio is right on every bar, and the honest way to use one is to know where it slips. Read [chord detection accuracy](/accuracy/): how accuracy is measured, which mixes confuse any detector, and how to get the most accurate chords out of a song — then judge this tool's chart against your own ears."
     }
   ],
   "faq": [

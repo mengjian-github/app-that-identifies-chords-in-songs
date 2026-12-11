@@ -41,6 +41,7 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
   const [loopEnd, setLoopEnd] = useState<number | null>(null);
   const [dragOver, setDragOver] = useState(false);
   const [status, setStatus] = useState("");
+  const [showUpgrade, setShowUpgrade] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -90,6 +91,8 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
       setProgress(1);
       setPhase("success");
       setStatus(t.toolStatusDone);
+      const avgConfidence = res.segments.reduce((s, x) => s + x.confidence, 0) / Math.max(1, res.segments.length);
+      track("result", { tool: "chord-detector", chords: res.segments.length, confidence: Math.round(avgConfidence * 100) });
     } catch {
       setErrKind("decode");
       setPhase("error");
@@ -114,6 +117,7 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
     if (!pending || !fileName) { fileRef.current?.click(); return; }
     if (pending.size > MAX_BYTES) { setErrKind("too_large"); setPhase("error"); return; }
     if (!(pending.type.startsWith("audio/") || AUDIO_RE.test(pending.name))) { setErrKind("unsupported"); setPhase("error"); return; }
+    track("use", { tool: "chord-detector", source: "file" });
     void analyse(pending);
   }, [analyse, fileName, pending, phase]);
 
@@ -128,7 +132,8 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
       setSrc(objectUrl.current);
       setPending(null);
       setFileName("The Entertainer (1902) — Scott Joplin");
-      void analyse(new File([bytes], "the-entertainer-1902.mp3", { type: "audio/mpeg" }));
+      track("use", { tool: "chord-detector", source: "sample" });
+    void analyse(new File([bytes], "the-entertainer-1902.mp3", { type: "audio/mpeg" }));
     } catch {
       setStatus("The sample could not be loaded — check your connection and try again.");
     }
@@ -343,9 +348,15 @@ export default function ChordDetectorTool({ t, id }: { t: UiStrings; id: string 
             </div>
 
             <p className="chord-quiet">
-              <a className="ss-secondary" data-shipsite-export download={chartName} href={chartUrl} onClick={() => track("export", { format: "txt" })}>
+              <a className="ss-secondary" data-shipsite-export download={chartName} href={chartUrl} onClick={() => { track("export", { format: "txt", tool: "chord-detector" }); setShowUpgrade(true); }}>
                 {t.resultDownloadChart}
               </a>{" "}
+              {showUpgrade ? (
+                <span className="chord-upgrade" data-shipsite-upgrade-note>
+                  Free tier: text chart exports like this one stay free. The paid plans add cloud analysis for songs
+                  your device cannot resolve — the <a href="/pricing/">plans</a> are on the pricing page.{" "}
+                </span>
+              ) : null}
               <button type="button" className="ss-link" onClick={() => { setPhase("idle"); setResult(null); setFileName(""); setTime(0); setPlaying(false); setStatus(""); fileRef.current?.click(); }}>
                 {t.toolDetectReplace}
               </button>

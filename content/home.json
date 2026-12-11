@@ -32,7 +32,7 @@
         },
         {
           "title": "Honest about what it hears",
-          "body": "Chords in real songs are mostly triads and their extensions ([Wikipedia: Chord (music)](https://en.wikipedia.org/wiki/Chord_(music))), but production can blur them. The chart shows the key it found, how many chords it mapped and an overall confidence number, and any chord you disagree with is a double-click away from corrected."
+          "body": "Chords in real songs are mostly triads and their extensions ([Wikipedia: Chord (music)](https://en.wikipedia.org/wiki/Chord_(music))), but production can blur them. The chart shows the key it found, how many chords it mapped and an overall confidence number, and any chord you disagree with is a double-click away from corrected — see [chord detection accuracy](/accuracy/) for how the site measures and reports it."
         }
       ]
     },
