@@ -20,4 +20,4 @@ _(none yet)_
 - 2026-12-10 · Audio Tools: home first-screen draft is written and kept in render_draft but never rendered (owner_browser_unavailable, cloud browser held for cost). Next run: render / with states "ready, working, playing, paused" befor — why: Owner chose no extra Cloudflare browser cost this month; the stage cannot produce the one approved drawing, so the build must render or verify from the kept draft, not redraw it. (from run_f3b27ca0-1e0-design)
 
 ## Lessons
-_(none yet)_
+- 2026-12-11 · Repair run on ver_7427073a: /refund/ RefundPage now renders ctas + FAQ from content/refund.json; .ss-button-secondary color must be declared at ≥ the specificity of the `.ss-* a.ss-button` rule in app/globals.css or it's — why: Future edits to buttons or event tracking here hit the same specificity trap and the same "missing event" question. (from run_b15def57-3b4)

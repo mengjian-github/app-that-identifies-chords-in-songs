@@ -266,6 +266,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/accuracy/",
+      "contentKey": "accuracy",
+      "role": "guide",
+      "title": "Chord Detection Accuracy – How Accurate Are AI Detectors?",
+      "description": "How accurate AI chord detection really is: how detectors are measured, what affects results, and how to get the most accurate chords from any song.",
+      "index": true,
+      "navLabel": "Accuracy",
+      "lastModified": "2026-12-11",
+      "canonical": "/accuracy/"
     }
   ],
   "nav": [
@@ -280,6 +291,10 @@
     {
       "label": "Song Chord Finder",
       "href": "/song-chord-finder/"
+    },
+    {
+      "label": "Accuracy",
+      "href": "/accuracy/"
     }
   ],
   "navGroups": [],

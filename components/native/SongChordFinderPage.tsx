@@ -47,6 +47,14 @@ export default function SongChordFinderPage() {
             ))}
           </div>
         </Section>
+        <Section id="related" title="Related reading">
+          <p>
+            Wondering how much to trust the chart? Read{" "}
+            <a href="/accuracy/">how accurate AI chord detectors are</a> — how
+            accuracy is measured, what affects it, and how to get the most
+            accurate chords from any song.
+          </p>
+        </Section>
         <Closing
           title="Put the song on, read the chords"
           action={<a className="ss-button" href="#chord-tool">Find the chords in your song</a>}

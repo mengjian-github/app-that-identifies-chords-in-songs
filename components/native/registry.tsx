@@ -11,6 +11,7 @@ import CookiesPage from "./CookiesPage";
 import PricingPage from "./PricingPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
+import AccuracyPage from "./AccuracyPage";
 import SongChordFinderPage from "./SongChordFinderPage";
 import TermsPage from "./TermsPage";
 
@@ -32,6 +33,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
+  "/accuracy/": AccuracyPage,
   "/song-chord-finder/": SongChordFinderPage,
   "/terms/": TermsPage,
 };

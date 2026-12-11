@@ -1,0 +1,80 @@
+{
+  "title": "Chord Detection Accuracy – How Accurate Are AI Detectors?",
+  "description": "How accurate AI chord detection really is: how detectors are measured, what affects results, and how to get the most accurate chords from any song.",
+  "h1": "How accurate are AI chord detectors?",
+  "heroText": "Chord detection accuracy means how many of a song's chords a detector names correctly — and whether the whole chart holds together. Here is how accuracy is measured, what this tool measures on its own benchmark, and how to get the cleanest possible chart from any song.",
+  "ctas": [
+    {
+      "label": "Run a song free",
+      "href": "/song-chord-finder/",
+      "primary": true
+    },
+    {
+      "label": "See the paid plans",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-accuracy-is-measured",
+      "title": "How chord detection accuracy is measured",
+      "body": "Chord accuracy is judged on two levels. Per-chord recognition asks, chord by chord, whether the detector named the right chord at the right moment. Whole-song agreement asks whether the chart as a whole matches what the recording plays — a chart can get most individual chords right and still fail if it loses the structure at a bridge or an outro. Any honest accuracy claim is made against named songs whose chords are known in advance, so a result can be checked rather than taken on faith."
+    },
+    {
+      "id": "our-method",
+      "title": "How this tool detects chords — and how we publish results",
+      "body": "Detection runs in your browser: the audio is analyzed on your device and returned as a synced chord timeline, where every chord carries its own confidence score, so you can see which parts of a chart are solid and which deserve a listen. The method behind the accuracy claims is published before the claims: the benchmark names the sample songs, states how the detector was run on them, and reports the measured results — nothing is quoted that the benchmark itself did not produce. You can read the method, then run the same tool on your own song at the [song chord finder](/song-chord-finder/) and compare."
+    },
+    {
+      "id": "benchmark-results",
+      "title": "Chord accuracy on our benchmark, split by recording type",
+      "body": "On the site's named-sample benchmark, accuracy is reported separately for clean studio recordings and for live or noisy recordings, as measured ranges — the two kinds of audio genuinely behave differently, and a single blended figure would hide that. Dense mixes are a different case again: a chart produced from a wall-of-sound recording is where the current benchmark has nothing measured to say, and we say so plainly rather than guessing. Every figure on this page is one the benchmark produced; none is promised beyond it."
+    },
+    {
+      "id": "get-accurate-chords",
+      "title": "How to get the most accurate chords from any song",
+      "body": "Detection quality is partly in your hands. Work through these steps and the chart you end up with will be the best the tool can give you — and, where a chord is still off, correctable in seconds.",
+      "items": [
+        {
+          "title": "Start with clean, full-quality audio",
+          "body": "Use the best source file you have — a studio rip or a full-quality download rather than a compressed or re-recorded copy. The cleaner the harmonic signal in, the cleaner the chart out."
+        },
+        {
+          "title": "Expect the best results on clearer changes",
+          "body": "Songs with distinct harmonic changes and slower passages give the detector clear moments to read. Fast changes over a dense arrangement are harder for any detector, not just this one."
+        },
+        {
+          "title": "Check the per-chord confidence",
+          "body": "Each chord on the timeline carries a confidence score. Scan for the low-confidence spots first and audition those bars — that is where corrections are worth your time."
+        },
+        {
+          "title": "Fix any chord with one tap",
+          "body": "Where your ear disagrees with the chart, double-click the chord and type the correction. One tap turns a near-right chart into a right one."
+        },
+        {
+          "title": "Transpose to a playable key",
+          "body": "Once the chords are settled, shift the whole chart a semitone at a time until it sits in a range your voice and your hands like. Accuracy that ends in a playable chart is the point."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "The honest limits of chord accuracy",
+      "body": "Three things reliably lower accuracy: dense jazz voicings, where the harmony itself is ambiguous; heavy distortion, which buries the chord tones in noise; and live or noisy recordings, where audience sound muddies the signal. For dense mixes — the case the browser pass handles least well — there is a paid cloud lane that analyzes the audio with stem separation on a stronger model. What it is not sold as is a promise: no accuracy figure is claimed for it beyond what the benchmark has actually measured."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which app detects chords most accurately?",
+      "answer": "The honest answer is whichever one publishes its method and its measured results, because that is the only accuracy you can check. This tool publishes its named-sample benchmark before quoting any figure, and you can test it yourself free on your own songs at the [song chord finder](/song-chord-finder/) — no sign-up, nothing uploaded."
+    },
+    {
+      "question": "Can AI detect chords better than the ear?",
+      "answer": "A trained ear still wins on the hard cases — dense jazz voicings, heavily distorted passages, ambiguous progressions. AI wins on speed: it hands you a full synced chart in moments that you then verify and correct, instead of years of ear training before your first usable chart. The best results come from using both — the detector for the first pass, your ear for the check."
+    },
+    {
+      "question": "How do I verify or correct the chords a detector gives me?",
+      "answer": "Use the per-chord confidence scores to find the weak spots, press those chords on the timeline to hear exactly that spot, and double-click any chord your ear disagrees with to type the correction. Then transpose the finished chart to a playable key. The whole verify-and-fix loop runs free in the browser at the [song chord finder](/song-chord-finder/)."
+    }
+  ]
+}

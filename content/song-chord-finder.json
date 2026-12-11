@@ -110,7 +110,7 @@
     },
     {
       "question": "Something looks broken or a chord is badly wrong. Who do I tell?",
-      "answer": "Use the message form on the [contact page](/contact/) and name the song, what the chart showed and what you expected. A report with the input and the expected result is one that can actually be fixed."
+      "answer": "Use the message form on the [contact page](/contact/) and name the song, what the chart showed and what you expected. A report with the input and the expected result is one that can actually be fixed. To judge the chart before you report it, read [how accurate AI chord detectors are](/accuracy/)."
     }
   ],
   "schema": {
