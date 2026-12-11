@@ -1,1 +1,18 @@
-{}
+{
+  "/images/practice-corner.png": {
+    "width": 880,
+    "height": 440,
+    "variants": [
+      {
+        "src": "/images/derived/practice-corner.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/practice-corner.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

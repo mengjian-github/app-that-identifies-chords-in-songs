@@ -53,12 +53,14 @@
 .ss-body a:hover, .ss-section a:hover { text-decoration-thickness: 2px; }
 .ss-body a.ss-button, .ss-section a.ss-button, .ss-legal a.ss-button, .ss-cards a.ss-button { color: var(--on-accent); text-decoration: none; }
 .ss-hero-lead a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-.ss-hero-lead p { max-width: 68ch; }
+.ss-hero-lead p { max-width: var(--ss-measure); }
+.lead { max-width: var(--ss-measure); }
 .ss-page-head { margin-bottom: 24px; }
-.ss-page-head h1 { font-size: 2.4rem; margin: 0 0 10px; }
-.ss-page-head .ss-lede { color: var(--text-quiet); font-size: 1.1rem; max-width: 65ch; margin: 0; }
-.ss-section { padding: 40px 0; }
-.ss-section h2 { font-size: 1.6rem; margin: 0 0 14px; }
+.ss-page-head h1 { font-size: 2.4rem; margin: 0 0 10px; max-width: var(--ss-measure); }
+.ss-page-head .ss-lede { color: var(--text-quiet); font-size: 1.1rem; max-width: var(--ss-measure); margin: 0; }
+.ss-section { padding-block: var(--ss-section); }
+.ss-section + .ss-section { margin-top: 0; }
+.ss-section h2 { font-size: 1.6rem; margin: 0 0 14px; max-width: var(--ss-measure); }
 .ss-legal { font-size: 0.98rem; color: var(--text); }
 .ss-legal h2 { margin-top: 8px; }
 .ss-legal time { color: var(--text-quiet); }
@@ -135,7 +137,7 @@ header :where(svg) { inline-size: 24px; max-inline-size: 24px; block-size: 24px;
 .ss-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* Trust line beside the plans: real usage numbers + refund and cancel terms. */
-.ss-trust { display: grid; gap: 6px; margin-top: 18px; padding: 16px 18px; background: var(--surface-alt); border: 1.5px solid var(--line); border-radius: var(--radius); }
+.ss-trust { display: grid; gap: var(--ss-related); margin-top: 18px; padding: 16px 18px; background: var(--surface-alt); border: 1.5px solid var(--line); border-radius: var(--radius); }
 .ss-trust p { margin: 0; font-size: 0.92rem; }
 .ss-trust-proof { color: var(--text); font-variant-numeric: tabular-nums; }
 .ss-trust-proof strong { font-weight: 700; }
@@ -270,3 +272,30 @@ th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--lin
   .ss-plan-grid, .ss-tool-body { grid-template-columns: 1fr; }
   .chord-key { font-size: 2rem; }
 }
+
+/* Drawn figures: the tool's own result as a visual anchor */
+.ss-figure { margin: 20px 0 8px; display: grid; gap: 10px; max-width: 80ch; }
+.ss-figure-strip { display: flex; border: 1.5px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface-alt); min-height: 64px; }
+.ss-figure-chord { display: flex; align-items: center; justify-content: center; font-weight: 700; border-right: 1px solid var(--line); padding: 12px 4px; min-width: 44px; flex-basis: 0; }
+.ss-figure-chord:last-child { border-right: 0; }
+.ss-figure-chord.is-active { background: var(--accent); color: #fff; }
+.ss-figure-chord.is-low { outline: 2px dashed var(--accent); outline-offset: -6px; }
+.ss-figure figcaption, .ss-fig-rows figcaption, .ss-updated { font-size: 0.9rem; color: var(--text-quiet); }
+.ss-fig-rows { display: grid; gap: 10px; max-width: 80ch; }
+.ss-fig-row { display: grid; grid-template-columns: minmax(160px, 220px) 1fr; align-items: center; gap: 12px; }
+.ss-fig-label { font-size: 0.95rem; }
+.ss-fig-bar { height: 26px; border-radius: 6px; border: 1.5px solid var(--line); background: var(--surface-alt); }
+.ss-fig-bar.is-solid { background: var(--accent); border-color: var(--accent); }
+.ss-fig-bar.is-hatched { background: repeating-linear-gradient(45deg, var(--accent), var(--accent) 6px, var(--surface-alt) 6px, var(--surface-alt) 12px); }
+.ss-fig-bar.is-none { background: transparent; border-style: dashed; }
+.ss-figure-img { max-width: 100%; height: auto; border: 1.5px solid var(--line); border-radius: var(--radius); margin-top: 18px; }
+
+/* How-to steps as scannable numbered cards */
+.ss-steps { display: grid; gap: 14px; list-style: none; margin: 18px 0 0; padding: 0; counter-reset: ss-step; max-width: 80ch; }
+.ss-steps li { counter-increment: ss-step; background: var(--surface-alt); border-radius: var(--radius); padding: 16px 18px 16px 58px; position: relative; line-height: 1.6; }
+.ss-steps li::before { content: counter(ss-step); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.95rem; }
+.ss-steps li > strong { display: block; margin: 0 0 4px; }
+
+/* Long list items read as one paragraph, scanned by their bold title */
+.ss-points li { line-height: 1.6; }
+.ss-points li > strong { display: block; margin: 0 0 4px; }

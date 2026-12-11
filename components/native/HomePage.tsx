@@ -1,6 +1,7 @@
 import { HeroTool, Section, Points, Closing } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import ChordDetectorTool from "@/components/native/ChordDetectorTool";
+import ChordStripFigure from "@/components/native/ChordStripFigure";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { Rich, Paragraphs } from "@/components/native/prose";
 import type { NativeRouteProps } from "@/components/native/registry";
@@ -33,7 +34,14 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               title={section.title}
             >
               {section.items?.length ? (
-                <Points items={section.items.map((i) => ({ title: i.title, text: <Rich text={i.body} /> }))} />
+                section.id === "capabilities" ? (
+                  <>
+                    <ChordStripFigure />
+                    <Points items={section.items.map((i) => ({ title: i.title, text: <Rich text={i.body} /> }))} />
+                  </>
+                ) : (
+                  <Points items={section.items.map((i) => ({ title: i.title, text: <Rich text={i.body} /> }))} />
+                )
               ) : (
                 <Paragraphs text={section.body} />
               )}

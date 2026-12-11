@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-11 · Pricing page states each price once, on its plan card ($2.99 first month / $6.99/mo on Pro, $5.83/mo billed $69.99 yearly on Pro yearly); the FAQ, comparison table and body copy reference the card instead of restating nu — why: Post-launch finding: the same price repeated in 2–3 places invited inconsistency; card is the single source of truth. (from run_a7a70f2f-8bd)
 
 ## Open issues
 - 2026-12-10 · Audio Tools: home first-screen draft is written and kept in render_draft but never rendered (owner_browser_unavailable, cloud browser held for cost). Next run: render / with states "ready, working, playing, paused" befor — why: Owner chose no extra Cloudflare browser cost this month; the stage cannot produce the one approved drawing, so the build must render or verify from the kept draft, not redraw it. (from run_f3b27ca0-1e0-design)

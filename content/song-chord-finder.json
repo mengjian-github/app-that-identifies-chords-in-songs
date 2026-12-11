@@ -3,7 +3,7 @@
   "lastCheckedAt": "2026-12-10",
   "description": "A free song chord finder that runs in your browser. Get a chord timeline you can transpose, loop and slow down. Nothing is uploaded.",
   "h1": "Song chord finder",
-  "heroText": "Upload a song and get its chords on a timeline that follows the music. This song chord finder runs on your own device — no sign-up, no daily limit. Transpose, capo, loop and slow-down tools come with the chart.",
+  "heroText": "Upload a song and get its chords on a synced timeline — free, on your own device.",
   "ctas": [
     {
       "label": "Find my song's chords",
@@ -28,7 +28,7 @@
         },
         {
           "title": "The key, found and shown",
-          "body": "Alongside the chart the finder reports the key it heard — A minor, E major and the rest — together with how many chords it mapped and its overall confidence. Change the key with the transpose control and the key line follows."
+          "body": "Alongside the chart the finder reports the key it heard — A minor, E major and the rest — together with how many chords it mapped and its overall confidence. Change the key with the transpose control and the key line follows. The [chord progression overview on Wikipedia](https://en.wikipedia.org/wiki/Chord_progression) shows how these names map to what a listener hears."
         },
         {
           "title": "Chord accuracy you can check by ear",
@@ -84,7 +84,7 @@
     {
       "id": "why-local",
       "title": "Why it runs on your device",
-      "body": "A chord detector only needs the audio, not your account. Running the analysis where the file already is keeps the free version free of accounts, and it is why there is no queue: your browser is the worker. Paid cloud analysis is the one case where a file travels, and that is stated before you buy, not after."
+      "body": "A chord detector only needs the audio, not your account. Running the analysis where the file already is keeps the free version free of accounts, and it is why there is no queue: your browser is the worker. Paid cloud analysis is the one case where a file travels, and that is stated before you buy, not after. The analysis path is the same in-page decode and analyze that the [Web Audio API on MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) documents — the audio never becomes a server upload."
     }
   ],
   "faq": [

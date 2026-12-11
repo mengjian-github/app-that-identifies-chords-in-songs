@@ -4,6 +4,7 @@ import ChordDetectorTool from "@/components/native/ChordDetectorTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { siteConfig } from "@/lib/site-config";
 import { Rich } from "@/components/native/prose";
+import ChordStripFigure from "@/components/native/ChordStripFigure";
 import finderContent from "@/content/song-chord-finder.json";
 import type { PageContent } from "@/lib/content";
 
@@ -32,11 +33,32 @@ export default function SongChordFinderPage() {
         {content.sections.map((section) => (
           <Section key={section.id} id={section.id} title={section.title}>
             {section.body ? <p className="lead"><Rich text={section.body} /></p> : null}
-            {section.items ? (
+            {section.id === "tool-support" && section.items?.length ? (
+              <>
+                <ChordStripFigure />
+                <Points items={section.items.slice(0, 3).map((item) => ({ title: item.title, text: <Rich text={item.body} /> }))} />
+                <ol className="ss-steps">
+                  {section.items.slice(3).map((item) => (
+                    <li key={item.title}>
+                      <strong>{item.title}</strong>
+                      <Rich text={item.body} />
+                    </li>
+                  ))}
+                </ol>
+              </>
+            ) : section.items ? (
               <Points items={section.items.map((item) => ({ title: item.title, text: <Rich text={item.body} /> }))} />
             ) : null}
           </Section>
         ))}
+        <Section id="related" title="Related reading">
+          <p>
+            Wondering how much to trust the chart? Read{" "}
+            <a href="/accuracy/">how accurate AI chord detectors are</a> — how
+            accuracy is measured, what affects it, and how to get the most
+            accurate chords from any song.
+          </p>
+        </Section>
         <Section id="faq" title="Song chord finder questions">
           <div className="ss-faq">
             {content.faq?.map((qa) => (
@@ -46,14 +68,6 @@ export default function SongChordFinderPage() {
               </details>
             ))}
           </div>
-        </Section>
-        <Section id="related" title="Related reading">
-          <p>
-            Wondering how much to trust the chart? Read{" "}
-            <a href="/accuracy/">how accurate AI chord detectors are</a> — how
-            accuracy is measured, what affects it, and how to get the most
-            accurate chords from any song.
-          </p>
         </Section>
         <Closing
           title="Put the song on, read the chords"

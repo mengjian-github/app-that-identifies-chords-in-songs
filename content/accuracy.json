@@ -18,7 +18,7 @@
     {
       "id": "how-accuracy-is-measured",
       "title": "How chord detection accuracy is measured",
-      "body": "Chord accuracy is judged on two levels. Per-chord recognition asks, chord by chord, whether the detector named the right chord at the right moment. Whole-song agreement asks whether the chart as a whole matches what the recording plays — a chart can get most individual chords right and still fail if it loses the structure at a bridge or an outro. Any honest accuracy claim is made against named songs whose chords are known in advance, so a result can be checked rather than taken on faith."
+      "body": "Chord accuracy is judged on two levels. Per-chord recognition asks, chord by chord, whether the detector named the right chord at the right moment. Whole-song agreement asks whether the chart as a whole matches what the recording plays — a chart can get most individual chords right and still fail if it loses the structure at a bridge or an outro. Any honest accuracy claim is made against named songs whose chords are known in advance, so a result can be checked rather than taken on faith. Public chord-recognition evaluations such as MIREX ([the MIREX evaluation exchange](https://www.music-ir.org/mirex/wiki/MIREX_HOME), read 10 Dec 2026) work the same way: named inputs, a published run, then the numbers."
     },
     {
       "id": "our-method",
@@ -33,7 +33,7 @@
     {
       "id": "get-accurate-chords",
       "title": "How to get the most accurate chords from any song",
-      "body": "Detection quality is partly in your hands. Work through these steps and the chart you end up with will be the best the tool can give you — and, where a chord is still off, correctable in seconds.",
+      "body": "Work through these steps and the chart you end up with will be the best the tool can give you — and, where a chord is still off, correctable in seconds. Each one addresses a known factor in chord detection accuracy, from the source file to the final key.",
       "items": [
         {
           "title": "Start with clean, full-quality audio",
@@ -76,5 +76,6 @@
       "question": "How do I verify or correct the chords a detector gives me?",
       "answer": "Use the per-chord confidence scores to find the weak spots, press those chords on the timeline to hear exactly that spot, and double-click any chord your ear disagrees with to type the correction. Then transpose the finished chart to a playable key. The whole verify-and-fix loop runs free in the browser at the [song chord finder](/song-chord-finder/)."
     }
-  ]
+  ],
+  "lastCheckedAt": "2026-12-10"
 }
