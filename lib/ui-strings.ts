@@ -27,7 +27,7 @@ const primary = {
   toolStageKey: "Finding the key",
   toolStatusEmpty: "Nothing analysed yet.",
   toolStatusSample: "Sample loaded — Scott Joplin’s “The Entertainer”, analysed on your device.",
-  toolSampleCredit: "Sample: “The Entertainer” (1902 piano roll) by Scott Joplin",
+  toolSampleCredit: "Sample: “The Entertainer” (1902) by Scott Joplin",
   toolSampleCreditSource: "public-domain recording via Wikimedia Commons",
   toolStatusDone: "Chart ready. Play it back and follow the chords.",
   toolErrUnsupportedTitle: "That file is not an audio format this tool reads.",

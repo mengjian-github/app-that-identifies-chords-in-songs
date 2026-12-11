@@ -31,7 +31,7 @@
         },
         {
           "title": "Pro yearly",
-          "body": "$5.83/month, billed $69.99 yearly. Save 17% against monthly. Same 50-analysis monthly allowance as Pro."
+          "body": "Billed once a year. Saves 17% against the monthly price. Same 50-analysis monthly allowance as Pro."
         },
         {
           "title": "Studio",
@@ -59,7 +59,7 @@
             "cells": [
               "Price",
               "$0",
-              "$6.99/mo ($2.99 first month)",
+              "Monthly price on the Pro card, with its first-month offer",
               "$16.99/mo"
             ],
             "status": "unconfirmed",
@@ -112,7 +112,7 @@
     },
     {
       "question": "How does the first-month offer work?",
-      "answer": "New Pro customers pay $2.99 for their first month, then $6.99/month from the second month on. It is a one-time offer per new customer, and the regular price is shown beside it before you check out."
+      "answer": "New Pro customers pay the first-month offer shown on the Pro card, then the regular monthly price from the second month on. It is a one-time offer per new customer, and both prices are shown beside each other before you check out."
     },
     {
       "question": "Can I cancel anytime?",

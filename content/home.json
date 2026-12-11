@@ -3,7 +3,7 @@
   "lastCheckedAt": "2026-12-10",
   "description": "Audio Tools listens to your song file and returns a chord timeline synced to the audio — editable, transposable to any key, loopable per section. Free, no sign-up.",
   "h1": "App that identifies chords in songs",
-  "heroText": "Pick a song file from your device and get its chords on a timeline that plays along — the app that identifies chords in songs, free, no account.",
+  "heroText": "Pick a song file and get chords on a timeline that plays along — free, no account.",
   "ctas": [
     {
       "label": "Identify chords in a song",

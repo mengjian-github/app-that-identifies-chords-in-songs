@@ -12,7 +12,7 @@ type PriceRow = { big: string; unit: string; was?: string; terms?: string };
 const PRICE_ROWS: Record<string, PriceRow> = {
   Free: { big: "$0", unit: "forever" },
   Pro: { big: "$2.99", unit: "first month", was: "$6.99", terms: "then $6.99/mo" },
-  "Pro yearly": { big: "$5.83", unit: "/mo", was: "$6.99", terms: "billed $69.99 yearly · save 17%" },
+  "Pro yearly": { big: "$5.83", unit: "/mo", terms: "billed $69.99 yearly · save 17%" },
   Studio: { big: "$16.99", unit: "/mo" },
   "Studio yearly": { big: "$12.50", unit: "/mo", was: "$16.99", terms: "billed $150 yearly · save 26%" },
 };
