@@ -45,12 +45,15 @@ export async function statsRoute(env, json) {
        (SELECT COUNT(*) FROM shipsite_events WHERE name='page_view'
           AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS visits,
        (SELECT COUNT(*) FROM shipsite_events WHERE name='task_complete'
-          AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS results`
+          AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS results,
+       (SELECT COUNT(*) FROM shipsite_events WHERE name='export'
+          AND occurred_at >= datetime('now', '-7 days') AND ${PROBE}) AS downloads`
   ).first();
   return json({
     days: 7,
     visits: Number(row?.visits ?? 0),
     results: Number(row?.results ?? 0),
+    downloads: Number(row?.downloads ?? 0),
     generatedAt: new Date().toISOString(),
   });
 }

@@ -30,6 +30,25 @@ export default function RefundPage() {
               ) : null}
             </Section>
           ))}
+          {content.faq?.length ? (
+            <div className="ss-faq">
+              {content.faq.map((qa) => (
+                <details key={qa.question}>
+                  <summary>{qa.question}</summary>
+                  <p>{qa.answer}</p>
+                </details>
+              ))}
+            </div>
+          ) : null}
+          {content.ctas?.length ? (
+            <p className="ss-cta-row">
+              {content.ctas.map((cta) => (
+                <a key={cta.href} className={cta.primary ? "ss-button" : "ss-button ss-button-secondary"} href={cta.href}>
+                  {cta.label}
+                </a>
+              ))}
+            </p>
+          ) : null}
         </article>
       </main>
       <SiteFooter />

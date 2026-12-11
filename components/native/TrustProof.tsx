@@ -5,7 +5,7 @@
 // the refund policy already promises, with a link to it.
 import { useEffect, useState } from "react";
 
-type Stats = { days: number; visits: number; results: number };
+type Stats = { days: number; visits: number; results: number; downloads: number };
 
 export function TrustProof() {
   const [stats, setStats] = useState<Stats | null>(null);
@@ -26,7 +26,9 @@ export function TrustProof() {
             Real numbers, last {stats.days} days: <strong>{stats.visits}</strong>{" "}
             {plural(stats.visits, "visit", "visits")} ·{" "}
             <strong>{stats.results}</strong>{" "}
-            {plural(stats.results, "chord chart completed", "chord charts completed")}.
+            {plural(stats.results, "chord chart completed", "chord charts completed")} ·{" "}
+            <strong>{stats.downloads}</strong>{" "}
+            {plural(stats.downloads, "chart downloaded", "charts downloaded")}.
           </>
         ) : (
           <>Real usage numbers load with the page from the site's own event record.</>
